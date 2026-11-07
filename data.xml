@@ -1,0 +1,2335 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mnauFest>
+  <festival>
+    <id>mnau-fest-2027</id>
+    <name>Mňau Fest</name>
+    <edition>2</edition>
+    <year>2027</year>
+    <tagline>Three days for people who love cats - and for the cats who need people.</tagline>
+    <type>Outdoor multi-genre festival dedicated to cats</type>
+    <themes>
+      <theme>cat care and behaviour</theme>
+      <theme>adoption and rescue</theme>
+      <theme>music</theme>
+      <theme>art and illustration</theme>
+      <theme>family activities</theme>
+      <theme>cat films</theme>
+    </themes>
+    <startDate>2027-08-06</startDate>
+    <endDate>2027-08-08</endDate>
+    <location>
+      <name>Letná Park (Letenské sady)</name>
+      <streetAddress>Letenské sady</streetAddress>
+      <postalCode>170 00</postalCode>
+      <city>Praha 7</city>
+      <country>CZ</country>
+      <geo>
+        <lat>50.0965</lat>
+        <lng>14.4235</lng>
+      </geo>
+    </location>
+    <languages>
+      <language>en</language>
+      <language>cs</language>
+    </languages>
+    <days>
+      <day>
+        <id>fri</id>
+        <date>2027-08-06</date>
+        <label>Friday</label>
+        <opens>14:00</opens>
+        <closes>23:00</closes>
+        <theme>Opening Day</theme>
+      </day>
+      <day>
+        <id>sat</id>
+        <date>2027-08-07</date>
+        <label>Saturday</label>
+        <opens>10:00</opens>
+        <closes>23:00</closes>
+        <theme>Family &amp; Agility Day</theme>
+      </day>
+      <day>
+        <id>sun</id>
+        <date>2027-08-08</date>
+        <label>Sunday</label>
+        <opens>10:00</opens>
+        <closes>20:00</closes>
+        <theme>International Cat Day</theme>
+      </day>
+    </days>
+    <tickets>
+      <ticket>
+        <id>day</id>
+        <name>Day pass</name>
+        <price>290</price>
+        <currency>CZK</currency>
+      </ticket>
+      <ticket>
+        <id>weekend</id>
+        <name>Weekend pass (3 days)</name>
+        <price>690</price>
+        <currency>CZK</currency>
+      </ticket>
+      <ticket>
+        <id>family</id>
+        <name>Family weekend pass (2 adults + up to 3 children)</name>
+        <price>1490</price>
+        <currency>CZK</currency>
+      </ticket>
+      <ticket>
+        <id>child</id>
+        <name>Children under 12</name>
+        <price>0</price>
+        <currency>CZK</currency>
+      </ticket>
+    </tickets>
+    <rules>
+      <rule>Visitors' own cats are not admitted. Only registered performing cats and shelter cats are on site.</rule>
+      <rule>Dogs are not admitted, except assistance dogs.</rule>
+      <rule>The Quiet Garden is entered by timed reservation only; please keep voices low.</rule>
+    </rules>
+  </festival>
+  <venues>
+    <venue id="v-whisker">
+      <name>Whisker Stage</name>
+      <type>open-air stage</type>
+      <capacity>3000</capacity>
+      <description>The main open-air stage on the Letná plain: concerts, the opening and closing, cat agility shows and the evening open-air cinema.</description>
+      <locationNote>North side of the Letná plain, facing the city.</locationNote>
+      <geo>
+        <lat>50.0985</lat>
+        <lng>14.4228</lng>
+      </geo>
+      <accessibility>
+        <stepFree>true</stepFree>
+        <wheelchairArea>true</wheelchairArea>
+        <quietHours>false</quietHours>
+      </accessibility>
+      <slug>whisker-stage</slug>
+    </venue>
+    <venue id="v-purr">
+      <name>Purr Pavilion</name>
+      <type>talks tent</type>
+      <capacity>250</capacity>
+      <description>A covered tent for talks, panels and Q&amp;A sessions with vets, behaviourists, researchers and authors.</description>
+      <locationNote>West edge of the Letná plain, 3 minutes' walk from Whisker Stage.</locationNote>
+      <geo>
+        <lat>50.0972</lat>
+        <lng>14.4196</lng>
+      </geo>
+      <accessibility>
+        <stepFree>true</stepFree>
+        <wheelchairArea>true</wheelchairArea>
+        <quietHours>false</quietHours>
+      </accessibility>
+      <slug>purr-pavilion</slug>
+    </venue>
+    <venue id="v-yarn">
+      <name>Yarn Tent</name>
+      <type>workshop and family tent</type>
+      <capacity>120</capacity>
+      <description>Workshops for all ages, puppet and shadow theatre and storytelling. Workshops have limited places and need registration.</description>
+      <locationNote>Family zone in Letenské sady, next to the picnic lawn.</locationNote>
+      <geo>
+        <lat>50.0958</lat>
+        <lng>14.421</lng>
+      </geo>
+      <accessibility>
+        <stepFree>true</stepFree>
+        <wheelchairArea>true</wheelchairArea>
+        <quietHours>false</quietHours>
+      </accessibility>
+      <slug>yarn-tent</slug>
+    </venue>
+    <venue id="v-quiet">
+      <name>Quiet Garden</name>
+      <type>calm zone with shelter cats</type>
+      <capacity>40</capacity>
+      <description>A fenced, shaded garden where cats from partner shelters wait for new homes. Entry by timed slot only, to keep the cats calm.</description>
+      <locationNote>Eastern part of Letenské sady, away from the main stage.</locationNote>
+      <geo>
+        <lat>50.096</lat>
+        <lng>14.4282</lng>
+      </geo>
+      <accessibility>
+        <stepFree>true</stepFree>
+        <wheelchairArea>false</wheelchairArea>
+        <quietHours>true</quietHours>
+      </accessibility>
+      <reservation>
+        <required>true</required>
+        <slotMinutes>30</slotMinutes>
+        <visitorsPerSlot>10</visitorsPerSlot>
+        <hours>
+          <fri>
+            <item>14:30</item>
+            <item>19:30</item>
+          </fri>
+          <sat>
+            <item>10:30</item>
+            <item>18:30</item>
+          </sat>
+          <sun>
+            <item>10:30</item>
+            <item>17:30</item>
+          </sun>
+        </hours>
+      </reservation>
+      <slug>quiet-garden</slug>
+    </venue>
+  </venues>
+  <performers>
+    <performer id="p01">
+      <name>The Velvet Paws</name>
+      <slug>the-velvet-paws</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>indie pop</tag>
+      </tags>
+      <bio>A four-piece indie pop band whose debut album was recorded with the drummer's cat asleep on the amplifier.</bio>
+      <image>images/performers/the-velvet-paws.svg</image>
+    </performer>
+    <performer id="p02">
+      <name>Zlaté vousky</name>
+      <slug>zlate-vousky</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Brno, CZ</origin>
+      <tags>
+        <tag>folk</tag>
+      </tags>
+      <bio>A Moravian folk trio reworking old Czech songs about cats, mice and village life.</bio>
+      <image>images/performers/zlate-vousky.svg</image>
+    </performer>
+    <performer id="p03">
+      <name>Midnight Tabby Quartet</name>
+      <slug>midnight-tabby-quartet</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Vienna, AT</origin>
+      <tags>
+        <tag>jazz</tag>
+      </tags>
+      <bio>A late-night jazz quartet known for soft brushes, slow tempos and long improvisations.</bio>
+      <image>images/performers/midnight-tabby-quartet.svg</image>
+    </performer>
+    <performer id="p04">
+      <name>Whisker Radio</name>
+      <slug>whisker-radio</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Berlin, DE</origin>
+      <tags>
+        <tag>lo-fi</tag>
+        <tag>electronic</tag>
+      </tags>
+      <bio>A lo-fi electronic producer who samples purring, rain and old radio broadcasts.</bio>
+      <image>images/performers/whisker-radio.svg</image>
+    </performer>
+    <performer id="p05">
+      <name>Mia Kovářová</name>
+      <slug>mia-kovarova</slug>
+      <type>music</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>singer-songwriter</tag>
+      </tags>
+      <bio>A singer-songwriter writing quiet, personal songs in Czech and English.</bio>
+      <image>images/performers/mia-kovarova.svg</image>
+    </performer>
+    <performer id="p06">
+      <name>Purrcussion Collective</name>
+      <slug>purrcussion-collective</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Ostrava, CZ</origin>
+      <tags>
+        <tag>percussion</tag>
+      </tags>
+      <bio>A twelve-member percussion ensemble playing on drums, pots and recycled cat-food tins.</bio>
+      <image>images/performers/purrcussion-collective.svg</image>
+    </performer>
+    <performer id="p07">
+      <name>Sardine Swing Orchestra</name>
+      <slug>sardine-swing-orchestra</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Bratislava, SK</origin>
+      <tags>
+        <tag>electro swing</tag>
+      </tags>
+      <bio>An electro-swing big band that turns any lawn into a dance floor.</bio>
+      <image>images/performers/sardine-swing-orchestra.svg</image>
+    </performer>
+    <performer id="p08">
+      <name>Lenka &amp; the Strays</name>
+      <slug>lenka-the-strays</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Plzeň, CZ</origin>
+      <tags>
+        <tag>indie rock</tag>
+      </tags>
+      <bio>A guitar-driven indie rock band whose members met while volunteering at an animal shelter.</bio>
+      <image>images/performers/lenka-the-strays.svg</image>
+    </performer>
+    <performer id="p09">
+      <name>Nine Lives Brass Band</name>
+      <slug>nine-lives-brass-band</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>brass</tag>
+      </tags>
+      <bio>A street brass band that has opened every edition of Mňau Fest.</bio>
+      <image>images/performers/nine-lives-brass-band.svg</image>
+    </performer>
+    <performer id="p10">
+      <name>Catnap Choir</name>
+      <slug>catnap-choir</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Olomouc, CZ</origin>
+      <tags>
+        <tag>a cappella</tag>
+      </tags>
+      <bio>A student a cappella choir singing lullabies and pop arrangements.</bio>
+      <image>images/performers/catnap-choir.svg</image>
+    </performer>
+    <performer id="p11">
+      <name>Moonlit Rooftops</name>
+      <slug>moonlit-rooftops</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Kraków, PL</origin>
+      <tags>
+        <tag>dream pop</tag>
+      </tags>
+      <bio>A dreamy synth-pop duo inspired by night walks across city rooftops.</bio>
+      <image>images/performers/moonlit-rooftops.svg</image>
+    </performer>
+    <performer id="p12">
+      <name>Tomáš Vousek Trio</name>
+      <slug>tomas-vousek-trio</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>jazz</tag>
+        <tag>piano</tag>
+      </tags>
+      <bio>A piano trio playing jazz standards and original pieces named after famous cats.</bio>
+      <image>images/performers/tomas-vousek-trio.svg</image>
+    </performer>
+    <performer id="p13">
+      <name>Ginger &amp; Tuna</name>
+      <slug>ginger-tuna</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Dublin, IE</origin>
+      <tags>
+        <tag>acoustic</tag>
+        <tag>folk</tag>
+      </tags>
+      <bio>An Irish acoustic duo with two guitars, one fiddle and many cat stories.</bio>
+      <image>images/performers/ginger-tuna.svg</image>
+    </performer>
+    <performer id="p14">
+      <name>Mňaukestr</name>
+      <slug>mnaukestr</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>children's music</tag>
+      </tags>
+      <bio>A children's orchestra performing sing-along songs for the youngest visitors.</bio>
+      <image>images/performers/mnaukestr.svg</image>
+    </performer>
+    <performer id="p15">
+      <name>Soft Paw Ambient</name>
+      <slug>soft-paw-ambient</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Liberec, CZ</origin>
+      <tags>
+        <tag>ambient</tag>
+      </tags>
+      <bio>A low-volume ambient project composed with animal behaviourists to be calming for cats.</bio>
+      <image>images/performers/soft-paw-ambient.svg</image>
+    </performer>
+    <performer id="p16">
+      <name>Hairball Heroes</name>
+      <slug>hairball-heroes</slug>
+      <type>music</type>
+      <entity>group</entity>
+      <origin>Brno, CZ</origin>
+      <tags>
+        <tag>garage rock</tag>
+        <tag>comedy</tag>
+      </tags>
+      <bio>A loud and funny garage rock band with songs about vets, hoovers and 3 a.m. zoomies.</bio>
+      <image>images/performers/hairball-heroes.svg</image>
+    </performer>
+    <performer id="p17">
+      <name>MVDr. Jana Horáková</name>
+      <slug>mvdr-jana-horakova</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>veterinary care</tag>
+        <tag>Q&amp;A</tag>
+      </tags>
+      <bio>A small-animal vet with 20 years of practice who answers visitors' questions about everyday cat health.</bio>
+      <image>images/performers/mvdr-jana-horakova.svg</image>
+    </performer>
+    <performer id="p18">
+      <name>Dr. Martin Šimek</name>
+      <slug>dr-martin-simek</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Brno, CZ</origin>
+      <tags>
+        <tag>behaviour</tag>
+      </tags>
+      <bio>A feline behaviourist who helps owners understand stress, scratching and litter-box problems.</bio>
+      <image>images/performers/dr-martin-simek.svg</image>
+    </performer>
+    <performer id="p19">
+      <name>Eva Lindqvist</name>
+      <slug>eva-lindqvist</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Stockholm, SE</origin>
+      <tags>
+        <tag>photography</tag>
+      </tags>
+      <bio>A cat photographer whose shelter portraits have helped hundreds of cats find homes.</bio>
+      <image>images/performers/eva-lindqvist.svg</image>
+    </performer>
+    <performer id="p20">
+      <name>Petr Novotný</name>
+      <slug>petr-novotny</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>shelters</tag>
+        <tag>adoption</tag>
+      </tags>
+      <bio>Manager of Tlapka Rescue Praha, one of the festival's partner shelters.</bio>
+      <image>images/performers/petr-novotny.svg</image>
+    </performer>
+    <performer id="p21">
+      <name>Dr. Aisha Rahman</name>
+      <slug>dr-aisha-rahman</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Edinburgh, UK</origin>
+      <tags>
+        <tag>welfare</tag>
+        <tag>research</tag>
+      </tags>
+      <bio>An animal welfare researcher studying what makes indoor cats happy.</bio>
+      <image>images/performers/dr-aisha-rahman.svg</image>
+    </performer>
+    <performer id="p22">
+      <name>Klára Benešová</name>
+      <slug>klara-benesova</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>books</tag>
+        <tag>children</tag>
+      </tags>
+      <bio>An author of children's books about a tabby cat living on Letná.</bio>
+      <image>images/performers/klara-benesova.svg</image>
+    </performer>
+    <performer id="p23">
+      <name>MVDr. Ondřej Malý</name>
+      <slug>mvdr-ondrej-maly</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Hradec Králové, CZ</origin>
+      <tags>
+        <tag>veterinary care</tag>
+        <tag>senior cats</tag>
+      </tags>
+      <bio>A vet focused on the care of senior cats and chronic illness.</bio>
+      <image>images/performers/mvdr-ondrej-maly.svg</image>
+    </performer>
+    <performer id="p24">
+      <name>Sofia Moretti</name>
+      <slug>sofia-moretti</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Milan, IT</origin>
+      <tags>
+        <tag>interior design</tag>
+      </tags>
+      <bio>An interior designer creating homes that work for both cats and people.</bio>
+      <image>images/performers/sofia-moretti.svg</image>
+    </performer>
+    <performer id="p25">
+      <name>Lukáš Dvořák</name>
+      <slug>lukas-dvorak</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>community cats</tag>
+        <tag>TNR</tag>
+      </tags>
+      <bio>Coordinator of a trap-neuter-return programme for Prague's community cats.</bio>
+      <image>images/performers/lukas-dvorak.svg</image>
+    </performer>
+    <performer id="p26">
+      <name>Hana Procházková</name>
+      <slug>hana-prochazkova</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Olomouc, CZ</origin>
+      <tags>
+        <tag>nutrition</tag>
+      </tags>
+      <bio>A pet nutritionist who separates feeding facts from internet myths.</bio>
+      <image>images/performers/hana-prochazkova.svg</image>
+    </performer>
+    <performer id="p27">
+      <name>Dr. Felix Brandt</name>
+      <slug>dr-felix-brandt</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Munich, DE</origin>
+      <tags>
+        <tag>cognition</tag>
+        <tag>research</tag>
+      </tags>
+      <bio>A researcher studying how cats learn, remember and recognise their owners.</bio>
+      <image>images/performers/dr-felix-brandt.svg</image>
+    </performer>
+    <performer id="p28">
+      <name>Veronika Krausová</name>
+      <slug>veronika-krausova</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>history</tag>
+      </tags>
+      <bio>A historian collecting stories of cats in Prague's history, from monasteries to pubs.</bio>
+      <image>images/performers/veronika-krausova.svg</image>
+    </performer>
+    <performer id="p29">
+      <name>Marek Svoboda</name>
+      <slug>marek-svoboda</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Pardubice, CZ</origin>
+      <tags>
+        <tag>first aid</tag>
+      </tags>
+      <bio>A certified pet first-aid instructor and former paramedic.</bio>
+      <image>images/performers/marek-svoboda.svg</image>
+    </performer>
+    <performer id="p30">
+      <name>Yuki Tanaka</name>
+      <slug>yuki-tanaka</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Osaka, JP</origin>
+      <tags>
+        <tag>cat cafés</tag>
+      </tags>
+      <bio>Founder of a welfare-focused cat café in Osaka.</bio>
+      <image>images/performers/yuki-tanaka.svg</image>
+    </performer>
+    <performer id="p31">
+      <name>Barbora Říhová</name>
+      <slug>barbora-rihova</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>adoption</tag>
+      </tags>
+      <bio>An adoption counsellor who helps people choose a cat that fits their life.</bio>
+      <image>images/performers/barbora-rihova.svg</image>
+    </performer>
+    <performer id="p32">
+      <name>Daniel Fischer</name>
+      <slug>daniel-fischer</slug>
+      <type>speaker</type>
+      <entity>person</entity>
+      <origin>Vienna, AT</origin>
+      <tags>
+        <tag>genetics</tag>
+      </tags>
+      <bio>A geneticist explaining why calico cats are almost always female.</bio>
+      <image>images/performers/daniel-fischer.svg</image>
+    </performer>
+    <performer id="p33">
+      <name>Anna Veselá</name>
+      <slug>anna-vesela</slug>
+      <type>workshop</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>illustration</tag>
+      </tags>
+      <bio>An illustrator who teaches people of all ages to draw cats in a few simple lines.</bio>
+      <image>images/performers/anna-vesela.svg</image>
+    </performer>
+    <performer id="p34">
+      <name>Kristýna Pokorná</name>
+      <slug>kristyna-pokorna</slug>
+      <type>workshop</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>DIY</tag>
+        <tag>upcycling</tag>
+      </tags>
+      <bio>A maker who turns cardboard, socks and corks into cat toys.</bio>
+      <image>images/performers/kristyna-pokorna.svg</image>
+    </performer>
+    <performer id="p35">
+      <name>Jakub Horák</name>
+      <slug>jakub-horak</slug>
+      <type>workshop</type>
+      <entity>person</entity>
+      <origin>Jihlava, CZ</origin>
+      <tags>
+        <tag>carpentry</tag>
+      </tags>
+      <bio>A carpenter building scratching posts and cat shelves from local wood.</bio>
+      <image>images/performers/jakub-horak.svg</image>
+    </performer>
+    <performer id="p36">
+      <name>Linnea Berg</name>
+      <slug>linnea-berg</slug>
+      <type>workshop</type>
+      <entity>person</entity>
+      <origin>Oslo, NO</origin>
+      <tags>
+        <tag>needle felting</tag>
+      </tags>
+      <bio>A textile artist who teaches needle felting of tiny wool cats.</bio>
+      <image>images/performers/linnea-berg.svg</image>
+    </performer>
+    <performer id="p37">
+      <name>Studio Kočkopes</name>
+      <slug>studio-kockopes</slug>
+      <type>workshop</type>
+      <entity>group</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>photography</tag>
+      </tags>
+      <bio>A pet photography studio sharing tips for taking great photos of your cat with a phone.</bio>
+      <image>images/performers/studio-kockopes.svg</image>
+    </performer>
+    <performer id="p38">
+      <name>Ivana Králová</name>
+      <slug>ivana-kralova</slug>
+      <type>workshop</type>
+      <entity>person</entity>
+      <origin>Brno, CZ</origin>
+      <tags>
+        <tag>training</tag>
+      </tags>
+      <bio>A trainer who demonstrates gentle clicker training with shelter cats.</bio>
+      <image>images/performers/ivana-kralova.svg</image>
+    </performer>
+    <performer id="p39">
+      <name>Tereza Marková</name>
+      <slug>tereza-markova</slug>
+      <type>workshop</type>
+      <entity>person</entity>
+      <origin>Kutná Hora, CZ</origin>
+      <tags>
+        <tag>ceramics</tag>
+      </tags>
+      <bio>A ceramicist teaching participants to make their own cat bowls.</bio>
+      <image>images/performers/tereza-markova.svg</image>
+    </performer>
+    <performer id="p40">
+      <name>Ruth O'Connell</name>
+      <slug>ruth-o-connell</slug>
+      <type>workshop</type>
+      <entity>person</entity>
+      <origin>Cork, IE</origin>
+      <tags>
+        <tag>knitting</tag>
+      </tags>
+      <bio>A knitter teaching simple patterns for cat beds and blankets.</bio>
+      <image>images/performers/ruth-o-connell.svg</image>
+    </performer>
+    <performer id="p41">
+      <name>Matěj Kolář</name>
+      <slug>matej-kolar</slug>
+      <type>workshop</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>comics</tag>
+        <tag>teens</tag>
+      </tags>
+      <bio>A comic artist running comic-strip workshops for teenagers.</bio>
+      <image>images/performers/matej-kolar.svg</image>
+    </performer>
+    <performer id="p42">
+      <name>Paws &amp; Pixels</name>
+      <slug>paws-pixels</slug>
+      <type>workshop</type>
+      <entity>group</entity>
+      <origin>Brno, CZ</origin>
+      <tags>
+        <tag>digital art</tag>
+      </tags>
+      <bio>A duo of digital illustrators teaching cat character design on tablets.</bio>
+      <image>images/performers/paws-pixels.svg</image>
+    </performer>
+    <performer id="p43">
+      <name>Zuzana Černá</name>
+      <slug>zuzana-cerna</slug>
+      <type>workshop</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>grooming</tag>
+      </tags>
+      <bio>A cat groomer showing gentle brushing and handling techniques.</bio>
+      <image>images/performers/zuzana-cerna.svg</image>
+    </performer>
+    <performer id="p44">
+      <name>Ondřej Kříž</name>
+      <slug>ondrej-kriz</slug>
+      <type>workshop</type>
+      <entity>person</entity>
+      <origin>Ústí nad Labem, CZ</origin>
+      <tags>
+        <tag>origami</tag>
+      </tags>
+      <bio>An origami artist folding cats from a single square of paper.</bio>
+      <image>images/performers/ondrej-kriz.svg</image>
+    </performer>
+    <performer id="p45">
+      <name>Agile Whiskers</name>
+      <slug>agile-whiskers</slug>
+      <type>cat-team</type>
+      <entity>group</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>agility</tag>
+      </tags>
+      <bio>A cat agility team of five cats and their owners, competing internationally.</bio>
+      <image>images/performers/agile-whiskers.svg</image>
+    </performer>
+    <performer id="p46">
+      <name>Team Mourek</name>
+      <slug>team-mourek</slug>
+      <type>cat-team</type>
+      <entity>group</entity>
+      <origin>Kladno, CZ</origin>
+      <tags>
+        <tag>tricks</tag>
+      </tags>
+      <bio>Three trick-trained cats who high-five, ring bells and jump through hoops.</bio>
+      <image>images/performers/team-mourek.svg</image>
+    </performer>
+    <performer id="p47">
+      <name>Bengal Bounce</name>
+      <slug>bengal-bounce</slug>
+      <type>cat-team</type>
+      <entity>group</entity>
+      <origin>Hradec Králové, CZ</origin>
+      <tags>
+        <tag>agility</tag>
+        <tag>Bengal</tag>
+      </tags>
+      <bio>A team of Bengal cats known for very fast agility runs.</bio>
+      <image>images/performers/bengal-bounce.svg</image>
+    </performer>
+    <performer id="p48">
+      <name>The Sphynx Club</name>
+      <slug>the-sphynx-club</slug>
+      <type>cat-team</type>
+      <entity>group</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>breed presentation</tag>
+      </tags>
+      <bio>Breeders and owners of Sphynx cats explaining the care of hairless cats.</bio>
+      <image>images/performers/the-sphynx-club.svg</image>
+    </performer>
+    <performer id="p49">
+      <name>Gentle Giants Maine Coon Club</name>
+      <slug>gentle-giants-maine-coon-club</slug>
+      <type>cat-team</type>
+      <entity>group</entity>
+      <origin>Liberec, CZ</origin>
+      <tags>
+        <tag>breed presentation</tag>
+      </tags>
+      <bio>Owners presenting the Maine Coon, one of the largest domestic cat breeds.</bio>
+      <image>images/performers/gentle-giants-maine-coon-club.svg</image>
+    </performer>
+    <performer id="p50">
+      <name>Clicker Kittens Academy</name>
+      <slug>clicker-kittens-academy</slug>
+      <type>cat-team</type>
+      <entity>group</entity>
+      <origin>Olomouc, CZ</origin>
+      <tags>
+        <tag>tricks</tag>
+        <tag>training</tag>
+      </tags>
+      <bio>A training school whose young cats show what positive training can achieve.</bio>
+      <image>images/performers/clicker-kittens-academy.svg</image>
+    </performer>
+    <performer id="p51">
+      <name>Feline Flyers</name>
+      <slug>feline-flyers</slug>
+      <type>cat-team</type>
+      <entity>group</entity>
+      <origin>Budapest, HU</origin>
+      <tags>
+        <tag>agility</tag>
+      </tags>
+      <bio>A Hungarian agility team and two-time winner of the Mňau Fest Agility Cup.</bio>
+      <image>images/performers/feline-flyers.svg</image>
+    </performer>
+    <performer id="p52">
+      <name>Ragdoll Relax</name>
+      <slug>ragdoll-relax</slug>
+      <type>cat-team</type>
+      <entity>group</entity>
+      <origin>Pilsen, CZ</origin>
+      <tags>
+        <tag>breed presentation</tag>
+      </tags>
+      <bio>Ragdoll owners introducing one of the calmest cat breeds.</bio>
+      <image>images/performers/ragdoll-relax.svg</image>
+    </performer>
+    <performer id="p53">
+      <name>Divadlo Na Tlapce</name>
+      <slug>divadlo-na-tlapce</slug>
+      <type>kids</type>
+      <entity>group</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>puppet theatre</tag>
+      </tags>
+      <bio>A puppet theatre company performing fairy tales about cats for children aged 3 to 8.</bio>
+      <image>images/performers/divadlo-na-tlapce.svg</image>
+    </performer>
+    <performer id="p54">
+      <name>Magda Hrubá</name>
+      <slug>magda-hruba</slug>
+      <type>kids</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>storytelling</tag>
+      </tags>
+      <bio>A storyteller who brings Czech and world cat legends to life.</bio>
+      <image>images/performers/magda-hruba.svg</image>
+    </performer>
+    <performer id="p55">
+      <name>Klaun Míca</name>
+      <slug>klaun-mica</slug>
+      <type>kids</type>
+      <entity>person</entity>
+      <origin>Brno, CZ</origin>
+      <tags>
+        <tag>clown</tag>
+      </tags>
+      <bio>A clown show about a cat who wants to become a circus star.</bio>
+      <image>images/performers/klaun-mica.svg</image>
+    </performer>
+    <performer id="p56">
+      <name>Kittycat Shadow Theatre</name>
+      <slug>kittycat-shadow-theatre</slug>
+      <type>kids</type>
+      <entity>group</entity>
+      <origin>Olomouc, CZ</origin>
+      <tags>
+        <tag>shadow theatre</tag>
+      </tags>
+      <bio>Shadow theatre with paper cats, coloured lights and live music.</bio>
+      <image>images/performers/kittycat-shadow-theatre.svg</image>
+    </performer>
+    <performer id="p57">
+      <name>Teatro Gatto</name>
+      <slug>teatro-gatto</slug>
+      <type>kids</type>
+      <entity>group</entity>
+      <origin>Bologna, IT</origin>
+      <tags>
+        <tag>mime</tag>
+      </tags>
+      <bio>A wordless mime show that works for children of any language.</bio>
+      <image>images/performers/teatro-gatto.svg</image>
+    </performer>
+    <performer id="p58">
+      <name>Malí mňaukaři</name>
+      <slug>mali-mnaukari</slug>
+      <type>kids</type>
+      <entity>group</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>dance</tag>
+      </tags>
+      <bio>A children's dance group with a choreography inspired by cat movements.</bio>
+      <image>images/performers/mali-mnaukari.svg</image>
+    </performer>
+    <performer id="p59">
+      <name>Lucie Pavlíková</name>
+      <slug>lucie-pavlikova</slug>
+      <type>film</type>
+      <entity>person</entity>
+      <origin>Prague, CZ</origin>
+      <tags>
+        <tag>documentary</tag>
+      </tags>
+      <bio>Director of the documentary 'Rooftop Kingdom' about the community cats of Prague.</bio>
+      <image>images/performers/lucie-pavlikova.svg</image>
+    </performer>
+    <performer id="p60">
+      <name>Henrik Sørensen</name>
+      <slug>henrik-srensen</slug>
+      <type>film</type>
+      <entity>person</entity>
+      <origin>Copenhagen, DK</origin>
+      <tags>
+        <tag>short film</tag>
+      </tags>
+      <bio>Director of 'The Ferry Cat', a short film about a cat living on a Danish ferry.</bio>
+      <image>images/performers/henrik-srensen.svg</image>
+    </performer>
+    <performer id="p61">
+      <name>Mourek Motion</name>
+      <slug>mourek-motion</slug>
+      <type>film</type>
+      <entity>group</entity>
+      <origin>Zlín, CZ</origin>
+      <tags>
+        <tag>animation</tag>
+      </tags>
+      <bio>An animation studio creating short cat cartoons for families.</bio>
+      <image>images/performers/mourek-motion.svg</image>
+    </performer>
+    <performer id="p62">
+      <name>Ji-woo Park</name>
+      <slug>ji-woo-park</slug>
+      <type>film</type>
+      <entity>person</entity>
+      <origin>Seoul, KR</origin>
+      <tags>
+        <tag>short film</tag>
+      </tags>
+      <bio>Director of 'Night Shift', a short film about a convenience-store cat in Seoul.</bio>
+      <image>images/performers/ji-woo-park.svg</image>
+    </performer>
+  </performers>
+  <programme>
+    <item id="e012">
+      <title>Workshop: Draw Your Cat</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T14:30:00+02:00</start>
+      <end>2027-08-06T16:00:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p33</performerId>
+      </performerIds>
+      <category>workshop</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Learn to draw a cat in a few simple lines. Materials provided.</description>
+    </item>
+    <item id="e007">
+      <title>Reading Your Cat's Body Language</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T15:00:00+02:00</start>
+      <end>2027-08-06T15:45:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p18</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Tails, ears and whiskers: what your cat is telling you.</description>
+    </item>
+    <item id="e015">
+      <title>Adoption Q&amp;A Corner</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T15:00:00+02:00</start>
+      <end>2027-08-06T15:30:00+02:00</end>
+      <venueId>v-quiet</venueId>
+      <performerIds>
+        <performerId>p31</performerId>
+      </performerIds>
+      <category>quiet</category>
+      <audience>adults</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Ask an adoption counsellor anything before meeting the cats.</description>
+    </item>
+    <item id="e008">
+      <title>Cat Nutrition: Myths and Facts</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T16:00:00+02:00</start>
+      <end>2027-08-06T16:45:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p26</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>adults</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Milk, raw food, grain-free: what the evidence actually says.</description>
+    </item>
+    <item id="e001">
+      <title>Opening Parade: Mňau Fest 2027</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T16:00:00+02:00</start>
+      <end>2027-08-06T16:30:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p09</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>The brass band opens the festival with a parade across the Letná plain.</description>
+    </item>
+    <item id="e013">
+      <title>Workshop: Upcycled Cat Toys</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T16:30:00+02:00</start>
+      <end>2027-08-06T18:00:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p34</performerId>
+      </performerIds>
+      <category>workshop</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Make cat toys from cardboard, old socks and corks.</description>
+    </item>
+    <item id="e009">
+      <title>From Street to Sofa: How Shelters Work</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T17:00:00+02:00</start>
+      <end>2027-08-06T17:45:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p20</performerId>
+        <performerId>p31</performerId>
+      </performerIds>
+      <category>panel</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>The journey of a rescued cat, from the first vet check to adoption.</description>
+    </item>
+    <item id="e016">
+      <title>Quiet Reading for Shelter Cats</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T17:00:00+02:00</start>
+      <end>2027-08-06T17:45:00+02:00</end>
+      <venueId>v-quiet</venueId>
+      <performerIds>
+        <performerId>p22</performerId>
+      </performerIds>
+      <category>quiet</category>
+      <audience>kids</audience>
+      <language>cs</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Children read aloud to shelter cats with the author. Calm voices only.</description>
+    </item>
+    <item id="e002">
+      <title>Agile Whiskers: Agility Show</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T17:00:00+02:00</start>
+      <end>2027-08-06T17:45:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p45</performerId>
+      </performerIds>
+      <category>cat-show</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Five agility cats run tunnels, jumps and weave poles. Please do not use flash.</description>
+    </item>
+    <item id="e010">
+      <title>Community Cats of Prague</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T18:00:00+02:00</start>
+      <end>2027-08-06T18:45:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p25</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>adults</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>How trap-neuter-return programmes help street cats in the city.</description>
+    </item>
+    <item id="e003">
+      <title>Ginger &amp; Tuna</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T18:30:00+02:00</start>
+      <end>2027-08-06T19:30:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p13</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Irish acoustic songs and cat stories for the early evening.</description>
+    </item>
+    <item id="e014">
+      <title>Workshop: Needle-Felted Cats</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T18:30:00+02:00</start>
+      <end>2027-08-06T20:00:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p36</performerId>
+      </performerIds>
+      <category>workshop</category>
+      <audience>adults</audience>
+      <language>en</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Felt a small wool cat to take home. Suitable for 14+.</description>
+    </item>
+    <item id="e011">
+      <title>Cats in Prague's History</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T19:00:00+02:00</start>
+      <end>2027-08-06T19:45:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p28</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Monastery mousers, pub cats and the famous cats of Prague's past.</description>
+    </item>
+    <item id="e004">
+      <title>The Velvet Paws</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T20:00:00+02:00</start>
+      <end>2027-08-06T21:00:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p01</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Indie pop under the Prague sunset.</description>
+    </item>
+    <item id="e005">
+      <title>Open-Air Cinema: Short Films</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T21:30:00+02:00</start>
+      <end>2027-08-06T22:00:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p60</performerId>
+        <performerId>p62</performerId>
+      </performerIds>
+      <category>film</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Two short films: 'The Ferry Cat' and 'Night Shift', introduced by their directors.</description>
+    </item>
+    <item id="e006">
+      <title>Open-Air Cinema: Rooftop Kingdom</title>
+      <dayId>fri</dayId>
+      <date>2027-08-06</date>
+      <start>2027-08-06T22:00:00+02:00</start>
+      <end>2027-08-06T23:00:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p59</performerId>
+      </performerIds>
+      <category>film</category>
+      <audience>adults</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Premiere of a documentary about Prague's community cats, with English subtitles.</description>
+    </item>
+    <item id="e034">
+      <title>Puppet Theatre: The Cat Who Lost Her Purr</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T10:00:00+02:00</start>
+      <end>2027-08-07T11:00:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p53</performerId>
+      </performerIds>
+      <category>kids</category>
+      <audience>kids</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>A puppet fairy tale for children aged 3 to 8.</description>
+    </item>
+    <item id="e026">
+      <title>Your First Cat: A Checklist</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T10:30:00+02:00</start>
+      <end>2027-08-07T11:15:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p31</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>adults</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Everything to prepare before bringing a new cat home.</description>
+    </item>
+    <item id="e017">
+      <title>Mňaukestr: Sing-Along Concert</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T10:30:00+02:00</start>
+      <end>2027-08-07T11:15:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p14</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>kids</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Sing-along songs for the youngest visitors and their parents.</description>
+    </item>
+    <item id="e040">
+      <title>Clicker Training Demonstration</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T11:00:00+02:00</start>
+      <end>2027-08-07T11:45:00+02:00</end>
+      <venueId>v-quiet</venueId>
+      <performerIds>
+        <performerId>p38</performerId>
+      </performerIds>
+      <category>quiet</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>A calm demonstration of positive training with shelter cats.</description>
+    </item>
+    <item id="e027">
+      <title>Caring for Senior Cats</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T11:30:00+02:00</start>
+      <end>2027-08-07T12:15:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p23</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>adults</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Kidneys, joints and teeth: helping older cats live well.</description>
+    </item>
+    <item id="e018">
+      <title>Breed Showcase: Gentle Giants and Ragdolls</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T11:30:00+02:00</start>
+      <end>2027-08-07T12:15:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p49</performerId>
+        <performerId>p52</performerId>
+      </performerIds>
+      <category>cat-show</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Meet two of the largest and calmest cat breeds and learn about their care.</description>
+    </item>
+    <item id="e035">
+      <title>Cat Legends from Around the World</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T11:30:00+02:00</start>
+      <end>2027-08-07T12:30:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p54</performerId>
+      </performerIds>
+      <category>kids</category>
+      <audience>kids</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Storytelling for children aged 5 and up.</description>
+    </item>
+    <item id="e028">
+      <title>Designing a Cat-Friendly Home</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T12:30:00+02:00</start>
+      <end>2027-08-07T13:15:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p24</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>adults</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Shelves, hiding places and stylish scratching posts for small flats.</description>
+    </item>
+    <item id="e019">
+      <title>Team Mourek: Trick Show</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T13:00:00+02:00</start>
+      <end>2027-08-07T13:45:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p46</performerId>
+      </performerIds>
+      <category>cat-show</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>High-fives, bells and hoops - all learned with positive training.</description>
+    </item>
+    <item id="e036">
+      <title>Workshop: Build a Scratching Post</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T13:00:00+02:00</start>
+      <end>2027-08-07T14:30:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p35</performerId>
+      </performerIds>
+      <category>workshop</category>
+      <audience>adults</audience>
+      <language>cs</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Build a scratching post from local wood and sisal rope to take home.</description>
+    </item>
+    <item id="e029">
+      <title>Inside the Feline Mind</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T13:30:00+02:00</start>
+      <end>2027-08-07T14:15:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p27</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>New research on how cats learn and recognise their people.</description>
+    </item>
+    <item id="e041">
+      <title>Gentle Grooming and Handling</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T14:00:00+02:00</start>
+      <end>2027-08-07T14:45:00+02:00</end>
+      <venueId>v-quiet</venueId>
+      <performerIds>
+        <performerId>p43</performerId>
+      </performerIds>
+      <category>quiet</category>
+      <audience>adults</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>How to brush and handle a nervous cat.</description>
+    </item>
+    <item id="e030">
+      <title>Photographing Shelter Cats</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T14:30:00+02:00</start>
+      <end>2027-08-07T15:15:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p19</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>How good photos help cats get adopted faster.</description>
+    </item>
+    <item id="e020">
+      <title>Agility Cup: Heats</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T14:30:00+02:00</start>
+      <end>2027-08-07T15:15:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p51</performerId>
+        <performerId>p47</performerId>
+      </performerIds>
+      <category>cat-show</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>The first round of the Mňau Fest Agility Cup.</description>
+    </item>
+    <item id="e037">
+      <title>Workshop: Cat Comics for Teens</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T15:00:00+02:00</start>
+      <end>2027-08-07T16:00:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p41</performerId>
+      </performerIds>
+      <category>workshop</category>
+      <audience>teens</audience>
+      <language>cs+en</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Create your own cat comic strip. Ages 12 to 17.</description>
+    </item>
+    <item id="e031">
+      <title>Cat Cafés Done Right</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T15:30:00+02:00</start>
+      <end>2027-08-07T16:15:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p30</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>adults</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>What a welfare-first cat café looks like, from Osaka to Prague.</description>
+    </item>
+    <item id="e042">
+      <title>Ambient Set for Cats and Humans</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T16:00:00+02:00</start>
+      <end>2027-08-07T16:30:00+02:00</end>
+      <venueId>v-quiet</venueId>
+      <performerIds>
+        <performerId>p15</performerId>
+      </performerIds>
+      <category>quiet</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Low-volume ambient music composed to be calming for cats.</description>
+    </item>
+    <item id="e021">
+      <title>Catnap Choir</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T16:00:00+02:00</start>
+      <end>2027-08-07T16:45:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p10</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>A cappella lullabies and pop arrangements.</description>
+    </item>
+    <item id="e032">
+      <title>Panel: Should Cats Perform?</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T16:30:00+02:00</start>
+      <end>2027-08-07T17:30:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p21</performerId>
+        <performerId>p18</performerId>
+      </performerIds>
+      <category>panel</category>
+      <audience>adults</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>An open discussion of the ethics of cat shows - including this festival's own rules.</description>
+    </item>
+    <item id="e038">
+      <title>Workshop: Origami Cats</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T16:30:00+02:00</start>
+      <end>2027-08-07T17:30:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p44</performerId>
+      </performerIds>
+      <category>workshop</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Fold cats from a single square of paper.</description>
+    </item>
+    <item id="e022">
+      <title>Zlaté vousky</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T17:30:00+02:00</start>
+      <end>2027-08-07T18:30:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p02</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Moravian folk songs about cats, mice and village life.</description>
+    </item>
+    <item id="e033">
+      <title>First Aid for Cats</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T18:00:00+02:00</start>
+      <end>2027-08-07T18:45:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p29</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>adults</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>What to do in the first minutes of an emergency.</description>
+    </item>
+    <item id="e039">
+      <title>Workshop: Ceramic Cat Bowls</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T18:00:00+02:00</start>
+      <end>2027-08-07T19:30:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p39</performerId>
+      </performerIds>
+      <category>workshop</category>
+      <audience>adults</audience>
+      <language>cs</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Shape and decorate your own cat bowl; bowls are fired and posted after the festival.</description>
+    </item>
+    <item id="e023">
+      <title>Sardine Swing Orchestra</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T19:00:00+02:00</start>
+      <end>2027-08-07T20:00:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p07</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Electro-swing big band - bring your dancing shoes.</description>
+    </item>
+    <item id="e024">
+      <title>Lenka &amp; the Strays</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T20:30:00+02:00</start>
+      <end>2027-08-07T21:30:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p08</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Indie rock from Plzeň.</description>
+    </item>
+    <item id="e025">
+      <title>Moonlit Rooftops</title>
+      <dayId>sat</dayId>
+      <date>2027-08-07</date>
+      <start>2027-08-07T22:00:00+02:00</start>
+      <end>2027-08-07T23:00:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p11</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Dream pop to close the Saturday night.</description>
+    </item>
+    <item id="e057">
+      <title>Shadow Theatre: Paper Cats</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T10:00:00+02:00</start>
+      <end>2027-08-08T11:00:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p56</performerId>
+      </performerIds>
+      <category>kids</category>
+      <audience>kids</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Shadow theatre with paper cats, coloured lights and live music.</description>
+    </item>
+    <item id="e051">
+      <title>Why Are Calico Cats Female?</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T10:30:00+02:00</start>
+      <end>2027-08-08T11:15:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p32</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>The genetics of coat colours, explained simply.</description>
+    </item>
+    <item id="e043">
+      <title>Malí mňaukaři: Cat Dance</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T10:30:00+02:00</start>
+      <end>2027-08-08T11:15:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p58</performerId>
+      </performerIds>
+      <category>kids</category>
+      <audience>kids</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>A children's dance performance inspired by cat movements.</description>
+    </item>
+    <item id="e063">
+      <title>International Cat Day: Adoption Stories</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T11:00:00+02:00</start>
+      <end>2027-08-08T11:45:00+02:00</end>
+      <venueId>v-quiet</venueId>
+      <performerIds>
+        <performerId>p20</performerId>
+        <performerId>p31</performerId>
+      </performerIds>
+      <category>quiet</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Adopters and shelter staff share stories of cats who found homes.</description>
+    </item>
+    <item id="e052">
+      <title>What Makes an Indoor Cat Happy</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T11:30:00+02:00</start>
+      <end>2027-08-08T12:15:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p21</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>adults</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Research-based tips for enriching an indoor cat's life.</description>
+    </item>
+    <item id="e044">
+      <title>Klaun Míca</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T11:30:00+02:00</start>
+      <end>2027-08-08T12:15:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p55</performerId>
+      </performerIds>
+      <category>kids</category>
+      <audience>kids</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>A clown show about a cat who dreams of the circus.</description>
+    </item>
+    <item id="e058">
+      <title>Teatro Gatto: Wordless Mime</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T11:30:00+02:00</start>
+      <end>2027-08-08T12:15:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p57</performerId>
+      </performerIds>
+      <category>kids</category>
+      <audience>kids</audience>
+      <language>none</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>A mime show without words, for children of any language.</description>
+    </item>
+    <item id="e053">
+      <title>Ask the Vet</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T12:30:00+02:00</start>
+      <end>2027-08-08T13:15:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p17</performerId>
+      </performerIds>
+      <category>talk</category>
+      <audience>adults</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Bring your questions about vaccinations, teeth, weight and more.</description>
+    </item>
+    <item id="e045">
+      <title>Clicker Kittens Academy Show</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T12:30:00+02:00</start>
+      <end>2027-08-08T13:15:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p50</performerId>
+      </performerIds>
+      <category>cat-show</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Young cats show what positive training can achieve.</description>
+    </item>
+    <item id="e059">
+      <title>Workshop: Knit a Cat Bed</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T12:30:00+02:00</start>
+      <end>2027-08-08T14:00:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p40</performerId>
+      </performerIds>
+      <category>workshop</category>
+      <audience>adults</audience>
+      <language>en</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Knit a simple cat bed. Basic knitting skills recommended.</description>
+    </item>
+    <item id="e046">
+      <title>Agility Cup: Final</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T13:30:00+02:00</start>
+      <end>2027-08-08T14:15:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p45</performerId>
+        <performerId>p47</performerId>
+        <performerId>p51</performerId>
+      </performerIds>
+      <category>cat-show</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>The final of the Mňau Fest Agility Cup.</description>
+    </item>
+    <item id="e054">
+      <title>Making Cat Films</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T14:00:00+02:00</start>
+      <end>2027-08-08T15:00:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p59</performerId>
+        <performerId>p61</performerId>
+      </performerIds>
+      <category>panel</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>How to film and animate cats without stressing them.</description>
+    </item>
+    <item id="e047">
+      <title>Meet the Sphynx</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T14:30:00+02:00</start>
+      <end>2027-08-08T15:15:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p48</performerId>
+      </performerIds>
+      <category>cat-show</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Why hairless cats need sunscreen and sweaters.</description>
+    </item>
+    <item id="e060">
+      <title>Workshop: Phone Photography of Pets</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T14:30:00+02:00</start>
+      <end>2027-08-08T16:00:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p37</performerId>
+      </performerIds>
+      <category>workshop</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Take better photos of your cat with just a phone.</description>
+    </item>
+    <item id="e064">
+      <title>Ambient Set for Cats and Humans</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T15:00:00+02:00</start>
+      <end>2027-08-08T15:30:00+02:00</end>
+      <venueId>v-quiet</venueId>
+      <performerIds>
+        <performerId>p15</performerId>
+      </performerIds>
+      <category>quiet</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Low-volume ambient music composed to be calming for cats.</description>
+    </item>
+    <item id="e048">
+      <title>Purrcussion Collective</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T15:30:00+02:00</start>
+      <end>2027-08-08T16:30:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p06</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>cs+en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Twelve drummers, pots and recycled cat-food tins.</description>
+    </item>
+    <item id="e055">
+      <title>Whisker Radio: Listening Session</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T16:30:00+02:00</start>
+      <end>2027-08-08T17:30:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p04</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>adults</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>A seated lo-fi electronic set built from purring, rain and radio.</description>
+    </item>
+    <item id="e061">
+      <title>Workshop: Digital Cat Characters</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T16:30:00+02:00</start>
+      <end>2027-08-08T18:00:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p42</performerId>
+      </performerIds>
+      <category>workshop</category>
+      <audience>teens</audience>
+      <language>cs+en</language>
+      <requiresRegistration>true</requiresRegistration>
+      <description>Design a cat character on a tablet. Tablets provided.</description>
+    </item>
+    <item id="e049">
+      <title>Hairball Heroes</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T17:00:00+02:00</start>
+      <end>2027-08-08T18:00:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p16</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>cs</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Loud and funny garage rock about everyday life with cats.</description>
+    </item>
+    <item id="e056">
+      <title>Tomáš Vousek Trio</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T17:45:00+02:00</start>
+      <end>2027-08-08T18:45:00+02:00</end>
+      <venueId>v-purr</venueId>
+      <performerIds>
+        <performerId>p12</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Jazz piano pieces named after famous cats.</description>
+    </item>
+    <item id="e062">
+      <title>Animated Cat Shorts for Families</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T18:15:00+02:00</start>
+      <end>2027-08-08T19:00:00+02:00</end>
+      <venueId>v-yarn</venueId>
+      <performerIds>
+        <performerId>p61</performerId>
+      </performerIds>
+      <category>film</category>
+      <audience>kids</audience>
+      <language>none</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>A selection of short, wordless cat cartoons.</description>
+    </item>
+    <item id="e050">
+      <title>Closing Concert: Midnight Tabby Quartet feat. Mia Kovářová</title>
+      <dayId>sun</dayId>
+      <date>2027-08-08</date>
+      <start>2027-08-08T18:30:00+02:00</start>
+      <end>2027-08-08T20:00:00+02:00</end>
+      <venueId>v-whisker</venueId>
+      <performerIds>
+        <performerId>p03</performerId>
+        <performerId>p05</performerId>
+      </performerIds>
+      <category>concert</category>
+      <audience>all</audience>
+      <language>en</language>
+      <requiresRegistration>false</requiresRegistration>
+      <description>Jazz and songs to close International Cat Day.</description>
+    </item>
+  </programme>
+  <shelters>
+    <shelter id="s-tlapka">
+      <name>Tlapka Rescue Praha</name>
+      <city>Praha</city>
+    </shelter>
+    <shelter id="s-vltava">
+      <name>Kočičí azyl Vltava</name>
+      <city>Mělník</city>
+    </shelter>
+    <shelter id="s-second">
+      <name>Second Life Cats</name>
+      <city>Brno</city>
+    </shelter>
+  </shelters>
+  <cats>
+    <cat id="c01">
+      <name>Mourek</name>
+      <slug>mourek</slug>
+      <sex>male</sex>
+      <ageYears>3</ageYears>
+      <coat>grey tabby</coat>
+      <shelterId>s-tlapka</shelterId>
+      <temperament>
+        <trait>playful</trait>
+        <trait>curious</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Found as a kitten in a Žižkov courtyard; loves feather toys.</story>
+      <image>images/cats/mourek.svg</image>
+    </cat>
+    <cat id="c02">
+      <name>Líza</name>
+      <slug>liza</slug>
+      <sex>female</sex>
+      <ageYears>7</ageYears>
+      <coat>tortoiseshell</coat>
+      <shelterId>s-tlapka</shelterId>
+      <temperament>
+        <trait>calm</trait>
+        <trait>affectionate</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>false</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>A lap cat who prefers to be the only cat in the home.</story>
+      <image>images/cats/liza.svg</image>
+    </cat>
+    <cat id="c03">
+      <name>Pepík</name>
+      <slug>pepik</slug>
+      <sex>male</sex>
+      <ageYears>1</ageYears>
+      <coat>black and white</coat>
+      <shelterId>s-tlapka</shelterId>
+      <temperament>
+        <trait>energetic</trait>
+        <trait>playful</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>false</apartmentSuitable>
+      <story>Needs space to run - ideally a house with a secured garden.</story>
+      <image>images/cats/pepik.svg</image>
+    </cat>
+    <cat id="c04">
+      <name>Bára</name>
+      <slug>bara</slug>
+      <sex>female</sex>
+      <ageYears>12</ageYears>
+      <coat>calico</coat>
+      <shelterId>s-tlapka</shelterId>
+      <temperament>
+        <trait>calm</trait>
+        <trait>gentle</trait>
+      </temperament>
+      <goodWithKids>false</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>A senior lady looking for a quiet retirement home.</story>
+      <image>images/cats/bara.svg</image>
+    </cat>
+    <cat id="c05">
+      <name>Uhlík</name>
+      <slug>uhlik</slug>
+      <sex>male</sex>
+      <ageYears>5</ageYears>
+      <coat>black</coat>
+      <shelterId>s-tlapka</shelterId>
+      <temperament>
+        <trait>shy</trait>
+        <trait>gentle</trait>
+      </temperament>
+      <goodWithKids>false</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Shy at first, very loving once he trusts you.</story>
+      <image>images/cats/uhlik.svg</image>
+    </cat>
+    <cat id="c06">
+      <name>Micka</name>
+      <slug>micka</slug>
+      <sex>female</sex>
+      <ageYears>2</ageYears>
+      <coat>ginger</coat>
+      <shelterId>s-tlapka</shelterId>
+      <temperament>
+        <trait>playful</trait>
+        <trait>affectionate</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Gets along with everyone, including other cats.</story>
+      <image>images/cats/micka.svg</image>
+    </cat>
+    <cat id="c07">
+      <name>Ferda</name>
+      <slug>ferda</slug>
+      <sex>male</sex>
+      <ageYears>4</ageYears>
+      <coat>brown tabby</coat>
+      <shelterId>s-tlapka</shelterId>
+      <temperament>
+        <trait>independent</trait>
+        <trait>curious</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>false</goodWithCats>
+      <apartmentSuitable>false</apartmentSuitable>
+      <story>An explorer who would love a safe outdoor enclosure.</story>
+      <image>images/cats/ferda.svg</image>
+    </cat>
+    <cat id="c08">
+      <name>Kiki</name>
+      <slug>kiki</slug>
+      <sex>female</sex>
+      <ageYears>1</ageYears>
+      <coat>white</coat>
+      <shelterId>s-vltava</shelterId>
+      <temperament>
+        <trait>energetic</trait>
+        <trait>curious</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Deaf from birth; communicates well with hand signals.</story>
+      <image>images/cats/kiki.svg</image>
+    </cat>
+    <cat id="c09">
+      <name>Bobeš</name>
+      <slug>bobes</slug>
+      <sex>male</sex>
+      <ageYears>9</ageYears>
+      <coat>ginger and white</coat>
+      <shelterId>s-vltava</shelterId>
+      <temperament>
+        <trait>calm</trait>
+        <trait>affectionate</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>A relaxed gentleman who enjoys sunny windowsills.</story>
+      <image>images/cats/bobes.svg</image>
+    </cat>
+    <cat id="c10">
+      <name>Šmudla</name>
+      <slug>smudla</slug>
+      <sex>female</sex>
+      <ageYears>6</ageYears>
+      <coat>grey</coat>
+      <shelterId>s-vltava</shelterId>
+      <temperament>
+        <trait>shy</trait>
+        <trait>calm</trait>
+      </temperament>
+      <goodWithKids>false</goodWithKids>
+      <goodWithCats>false</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Needs a patient adopter and a calm, adult-only home.</story>
+      <image>images/cats/smudla.svg</image>
+    </cat>
+    <cat id="c11">
+      <name>Tygr</name>
+      <slug>tygr</slug>
+      <sex>male</sex>
+      <ageYears>2</ageYears>
+      <coat>orange tabby</coat>
+      <shelterId>s-vltava</shelterId>
+      <temperament>
+        <trait>energetic</trait>
+        <trait>playful</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>false</apartmentSuitable>
+      <story>Lots of energy; best with an experienced owner.</story>
+      <image>images/cats/tygr.svg</image>
+    </cat>
+    <cat id="c12">
+      <name>Zuzka</name>
+      <slug>zuzka</slug>
+      <sex>female</sex>
+      <ageYears>3</ageYears>
+      <coat>tabby and white</coat>
+      <shelterId>s-vltava</shelterId>
+      <temperament>
+        <trait>affectionate</trait>
+        <trait>gentle</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Loves children and purrs constantly.</story>
+      <image>images/cats/zuzka.svg</image>
+    </cat>
+    <cat id="c13">
+      <name>Rudla</name>
+      <slug>rudla</slug>
+      <sex>male</sex>
+      <ageYears>10</ageYears>
+      <coat>black and white</coat>
+      <shelterId>s-vltava</shelterId>
+      <temperament>
+        <trait>independent</trait>
+        <trait>calm</trait>
+      </temperament>
+      <goodWithKids>false</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Prefers quiet company and regular routines.</story>
+      <image>images/cats/rudla.svg</image>
+    </cat>
+    <cat id="c14">
+      <name>Bella</name>
+      <slug>bella</slug>
+      <sex>female</sex>
+      <ageYears>4</ageYears>
+      <coat>blue cream</coat>
+      <shelterId>s-second</shelterId>
+      <temperament>
+        <trait>affectionate</trait>
+        <trait>calm</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Bonded with Max - they should be adopted together.</story>
+      <image>images/cats/bella.svg</image>
+    </cat>
+    <cat id="c15">
+      <name>Max</name>
+      <slug>max</slug>
+      <sex>male</sex>
+      <ageYears>4</ageYears>
+      <coat>cream</coat>
+      <shelterId>s-second</shelterId>
+      <temperament>
+        <trait>playful</trait>
+        <trait>gentle</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Bonded with Bella - they should be adopted together.</story>
+      <image>images/cats/max.svg</image>
+    </cat>
+    <cat id="c16">
+      <name>Juno</name>
+      <slug>juno</slug>
+      <sex>female</sex>
+      <ageYears>1</ageYears>
+      <coat>seal point</coat>
+      <shelterId>s-second</shelterId>
+      <temperament>
+        <trait>curious</trait>
+        <trait>energetic</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Climbs everything; needs a tall scratching tree.</story>
+      <image>images/cats/juno.svg</image>
+    </cat>
+    <cat id="c17">
+      <name>Oskar</name>
+      <slug>oskar</slug>
+      <sex>male</sex>
+      <ageYears>8</ageYears>
+      <coat>grey tabby</coat>
+      <shelterId>s-second</shelterId>
+      <temperament>
+        <trait>calm</trait>
+        <trait>independent</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>false</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Has diabetes under control; needs daily insulin.</story>
+      <image>images/cats/oskar.svg</image>
+    </cat>
+    <cat id="c18">
+      <name>Nela</name>
+      <slug>nela</slug>
+      <sex>female</sex>
+      <ageYears>2</ageYears>
+      <coat>black</coat>
+      <shelterId>s-second</shelterId>
+      <temperament>
+        <trait>shy</trait>
+        <trait>gentle</trait>
+      </temperament>
+      <goodWithKids>false</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>Came from a hoarding case; slowly learning to trust.</story>
+      <image>images/cats/nela.svg</image>
+    </cat>
+    <cat id="c19">
+      <name>Hugo</name>
+      <slug>hugo</slug>
+      <sex>male</sex>
+      <ageYears>6</ageYears>
+      <coat>brown tabby</coat>
+      <shelterId>s-second</shelterId>
+      <temperament>
+        <trait>affectionate</trait>
+        <trait>curious</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>false</apartmentSuitable>
+      <story>Former outdoor cat who still loves a garden.</story>
+      <image>images/cats/hugo.svg</image>
+    </cat>
+    <cat id="c20">
+      <name>Ema</name>
+      <slug>ema</slug>
+      <sex>female</sex>
+      <ageYears>14</ageYears>
+      <coat>tortoiseshell</coat>
+      <shelterId>s-second</shelterId>
+      <temperament>
+        <trait>calm</trait>
+        <trait>affectionate</trait>
+      </temperament>
+      <goodWithKids>true</goodWithKids>
+      <goodWithCats>true</goodWithCats>
+      <apartmentSuitable>true</apartmentSuitable>
+      <story>The oldest cat at the festival and the friendliest.</story>
+      <image>images/cats/ema.svg</image>
+    </cat>
+  </cats>
+</mnauFest>

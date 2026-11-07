@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mňau Fest 2027 – Low-fidelity Prototype (Wireframes)</title>
+<meta name="description" content="Mobile-first low-fidelity wireframes of Mňau Fest 2027 covering key scenarios S1–S3 and the desktop layout.">
+<style>
+  :root { --ink: #222; --mid: #888; --light: #e6e6e6; --box: #f4f4f4; --note: #fff7c2; --accent: #555; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color: var(--ink); background: #fafafa; }
+  header.page, main { max-width: 1320px; margin: 0 auto; padding: 1.5rem 1rem; }
+  h1 { margin: 0 0 .5rem; font-size: 1.8rem; }
+  h2 { margin: 2.5rem 0 .25rem; font-size: 1.35rem; }
+  .intro { max-width: 60rem; }
+  .flow { display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: flex-start; margin-top: 1rem; }
+  figure { margin: 0; width: 260px; }
+  figcaption { font-size: .85rem; margin-top: .5rem; }
+  figcaption strong { display: block; }
+  .phone { border: 2px solid var(--ink); border-radius: 22px; padding: 10px; background: #fff; min-height: 470px; display: flex; flex-direction: column; gap: 7px; font-size: 11px; }
+  .bar { display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--ink); padding-bottom: 6px; font-weight: 700; }
+  .bar span { border: 1px solid var(--ink); border-radius: 4px; padding: 0 4px; font-weight: 400; }
+  .box { background: var(--box); border: 1px dashed var(--mid); border-radius: 6px; padding: 6px; }
+  .img { background: repeating-linear-gradient(45deg, var(--light) 0 6px, #fff 6px 12px); border: 1px solid var(--mid); border-radius: 6px; display: grid; place-items: center; color: var(--mid); }
+  .btn { display: inline-block; border: 1.5px solid var(--ink); border-radius: 999px; padding: 2px 8px; font-weight: 700; }
+  .btn.fill { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 4px; }
+  .chip { border: 1px solid var(--ink); border-radius: 999px; padding: 1px 6px; }
+  .chip.on { background: var(--ink); color: #fff; }
+  .card { border: 1px solid var(--ink); border-left: 5px solid var(--accent); border-radius: 6px; padding: 5px 6px; display: grid; grid-template-columns: 1fr auto; gap: 2px 6px; }
+  .card b { grid-column: 1; }
+  .card small { grid-column: 1; color: #555; }
+  .card .btn { grid-column: 2; grid-row: 1 / span 3; align-self: start; font-size: 10px; }
+  .warn { background: #ffd6dc; border: 1px solid #a33; border-radius: 4px; padding: 3px 5px; }
+  .ok { background: #d9f5e5; border: 1px solid #285; border-radius: 4px; padding: 3px 5px; }
+  .line { height: 7px; background: var(--light); border-radius: 3px; }
+  .line.short { width: 60%; }
+  .field { border: 1px solid var(--ink); border-radius: 4px; padding: 2px 5px; color: var(--mid); }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
+  .note { background: var(--note); border: 1px solid #d9c55a; border-radius: 6px; padding: .5rem .75rem; font-size: .85rem; margin-top: .5rem; }
+  .desktop { border: 2px solid var(--ink); border-radius: 10px; background: #fff; padding: 12px; display: grid; gap: 10px; font-size: 12px; max-width: 980px; }
+  .desk-cols { display: grid; grid-template-columns: 250px 1fr; gap: 12px; }
+  .tt { display: grid; grid-template-columns: 40px repeat(4, 1fr); gap: 4px; }
+  .tt div { min-height: 22px; }
+  .tt .h { font-weight: 700; border-bottom: 2px solid var(--ink); }
+  .arrow { align-self: center; font-size: 1.6rem; color: var(--mid); }
+  table { border-collapse: collapse; margin-top: .5rem; }
+  th, td { border: 1px solid #bbb; padding: .35rem .6rem; text-align: left; vertical-align: top; }
+</style>
+</head>
+<body>
+<header class="page">
+  <h1>Mňau Fest 2027 – low-fidelity prototype</h1>
+  <p class="intro">Mobile-first wireframes based on <code>project-specification.md</code> (revised after the Seminar 2 feedback: simulated sign-up/log-in added to the IA, and Quiet Garden reservations are part of the My Programme plan). They show the structure, navigation and information hierarchy for the key scenarios S1–S3 and the desktop layout. Colours, images and texts are placeholders: grey striped boxes are images, the dark left border on cards stands for the venue colour.</p>
+</header>
+<main>
+
+<h2>Global navigation (all pages)</h2>
+<div class="flow">
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥ 2</span> <span>☰ Menu</span></div></div>
+      <div class="box">Home › Programme (breadcrumbs)</div>
+      <div class="box" style="flex:1">page content</div>
+      <div class="box">Footer: festival + address · Explore · Visitor help</div>
+    </div>
+    <figcaption><strong>Header, mobile</strong>Logo → Home. Search, Account (👤, green dot when signed in) and My Programme (badge = saved events + reserved slots) are always visible; the 5 main sections are behind "Menu".</figcaption>
+  </figure>
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥ 2</span> <span>✕ Menu</span></div></div>
+      <div class="box">Programme</div><div class="box">Performers</div><div class="box">Venues</div><div class="box">Adopt a Cat</div><div class="box">Info</div>
+      <div class="box" style="flex:1;opacity:.4">page content</div>
+    </div>
+    <figcaption><strong>Menu open</strong>Large touch targets (≥ 44 px), Esc closes the menu.</figcaption>
+  </figure>
+</div>
+
+<h2>Account – simulated sign-up / log-in (optional)</h2>
+<div class="flow">
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥ 2</span> <span>☰</span></div></div>
+      <b style="font-size:14px">My Programme</b>
+      <div class="box" style="background:#fff1e6">You are using My Programme as a <b>guest</b>. <u>Log in</u> or <u>create an account</u> to keep your programme.</div>
+      <div>2 saved events · 0 visits</div>
+      <div class="card"><b>10:00 Puppet theatre</b><small>Yarn Tent</small><span class="btn fill">♥ Saved</span></div>
+      <div class="card"><b>11:30 Cat legends</b><small>Yarn Tent</small><span class="btn fill">♥ Saved</span></div>
+    </div>
+    <figcaption><strong>1. Entry points</strong>👤 in the header (every page), the guest banner in My Programme, and "Log in" on the booking form. Sign-up is never required.</figcaption>
+  </figure>
+  <div class="arrow">→</div>
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥ 2</span> <span>☰</span></div></div>
+      <div class="box">Home › Account</div>
+      <b style="font-size:14px">Your account</b>
+      <div class="note" style="margin:0;font-size:10px">Demo: simulated, stored only in this browser; passwords are not stored.</div>
+      <div class="box"><b>Log in</b><div class="field">Email</div><div class="field">Password</div><span class="btn fill">Log in</span></div>
+      <div class="box"><b>Create an account</b><div class="field">Name</div><div class="field">Email</div><div class="field">Password (8+)</div><span class="btn fill">Create account</span></div>
+    </div>
+    <figcaption><strong>2. Account page</strong>Log in and Create account on one page (side by side on desktop). Errors in a summary and at each field.</figcaption>
+  </figure>
+  <div class="arrow">→</div>
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤•</span> <span>♥ 2</span> <span>☰</span></div></div>
+      <div class="box">Home › Account</div>
+      <b style="font-size:14px">You are signed in</b>
+      <div>Jana · jana@example.com</div>
+      <div>Your plan: 2 saved events and 0 Quiet Garden visits</div>
+      <span class="btn fill">Open My Programme</span>
+      <span class="btn">Log out</span>
+      <small>Log out → the browser shows an empty guest plan; log in again → the plan comes back.</small>
+    </div>
+    <figcaption><strong>3. Signed in</strong>The header icon shows the signed-in state. After log-in the user returns to the page they came from (e.g. My Programme).</figcaption>
+  </figure>
+</div>
+
+<h2>S1 – Parent plans Saturday morning with a child</h2>
+<div class="flow">
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥</span> <span>☰</span></div></div>
+      <div class="img" style="height:90px">hero illustration</div>
+      <b style="font-size:15px">Mňau Fest 2027</b>
+      <div class="line"></div><div class="line short"></div>
+      <div><span class="btn fill">Explore the programme</span> <span class="btn">Tickets</span></div>
+      <div class="box"><b>At a glance</b> What · When · Where · Tickets · Cats</div>
+      <div class="box"><b>Now &amp; next</b> per venue</div>
+      <div class="grid2"><div class="box">Fri</div><div class="box">Sat</div></div>
+      <div class="box">Highlights · Featured performers · Adopt teaser</div>
+    </div>
+    <figcaption><strong>1. Home</strong>Primary call to action "Explore the programme"; day cards link to the programme filtered by day.</figcaption>
+  </figure>
+  <div class="arrow">→</div>
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥</span> <span>☰</span></div></div>
+      <b style="font-size:14px">Programme</b>
+      <div class="box">
+        Day <div class="chips"><span class="chip">All</span><span class="chip">Fri</span><span class="chip on">Sat</span><span class="chip">Sun</span></div>
+        <div class="field">Venue: All venues ▾</div>
+        <div class="field">Type: All types ▾</div>
+        <div class="field">Audience: For kids ▾</div>
+        <div>Showing 3 of 64 · [List] [Timetable]</div>
+      </div>
+      <b>Saturday 7 August</b>
+      <div class="card"><b>10:00 Puppet theatre</b><small>Yarn Tent · For kids</small><span class="btn">♥ Save</span></div>
+      <div class="card"><b>10:30 Sing-along concert</b><small>Whisker Stage · For kids</small><span class="btn">♥ Save</span></div>
+      <div class="card"><b>11:30 Cat legends</b><small>Yarn Tent · For kids</small><span class="btn">♥ Save</span></div>
+    </div>
+    <figcaption><strong>2. Programme with filters</strong>Filters at the top; the result count updates live; the filter state is kept in the URL so it can be shared.</figcaption>
+  </figure>
+  <div class="arrow">→</div>
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥ 2</span> <span>☰</span></div></div>
+      <b style="font-size:14px">My Programme</b>
+      <div>2 saved events · <span style="color:#a33">2 overlap</span></div>
+      <div><span class="btn">.ics</span> <span class="btn">Print</span> <span class="btn">Clear all</span></div>
+      <b>Saturday 7 August</b>
+      <div class="card"><b>10:00–11:00 Puppet theatre</b><small>Yarn Tent</small><span class="btn fill">♥ Saved</span></div>
+      <div class="warn">Clashes with Sing-along concert (10:30, Whisker Stage)</div>
+      <div class="card"><b>10:30–11:15 Sing-along</b><small>Whisker Stage</small><span class="btn fill">♥ Saved</span></div>
+      <div class="warn">Clashes with Puppet theatre</div>
+    </div>
+    <figcaption><strong>3. My Programme</strong>A clash warning appears immediately after saving (toast) and stays visible here. The user replaces the concert with the 11:30 storytelling, and the plan is clash-free.</figcaption>
+  </figure>
+  <div class="arrow">→</div>
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥ 2</span> <span>☰</span></div></div>
+      <div class="box">Home › Account</div>
+      <b style="font-size:14px">Create an account</b>
+      <small>Optional. Demo: stored only in this browser.</small>
+      <div class="field">Name: Jana</div>
+      <div class="field">Email: jana@example.com</div>
+      <div class="field">Password ••••••••</div>
+      <span class="btn fill">Create account</span>
+      <div class="ok">✓ Signed in as Jana · 2 saved events moved to your account</div>
+      <b>My Programme</b>
+      <div class="ok">Signed in as Jana – your programme is saved to your account</div>
+      <div class="card"><b>10:00 Puppet theatre</b><small>Yarn Tent</small><span class="btn fill">♥ Saved</span></div>
+      <div class="card"><b>11:30 Cat legends</b><small>Yarn Tent</small><span class="btn fill">♥ Saved</span></div>
+    </div>
+    <figcaption><strong>4. Keep the plan (optional sign-up)</strong>The guest banner in My Programme offers "Log in / Create account". After sign-up the guest plan is moved to the account and comes back after the next log-in.</figcaption>
+  </figure>
+</div>
+<p class="note">Design decision: an account is <strong>optional</strong>. Visitors can save events and book visits as guests (no sign-up barrier); signing up keeps the plan under their name. In the client-only prototype the account is simulated (localStorage, no backend).</p>
+
+<h2>S2 – Potential adopter books a Quiet Garden visit</h2>
+<div class="flow">
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥</span> <span>☰</span></div></div>
+      <b style="font-size:14px">Adopt a Cat</b>
+      <div class="box">How adoption works: 1 find · 2 book · 3 talk · 4 home visit</div>
+      <div class="box">Suitable for: ☑ children ☐ other cats ☑ flat<br><div class="field">Age ▾</div><div class="field">Shelter ▾</div>Showing 11 of 20 cats</div>
+      <div class="grid2"><div class="img" style="height:60px">cat</div><div class="img" style="height:60px">cat</div></div>
+      <div class="grid2"><small>Zuzka · 3 y</small><small>Ema · 14 y</small></div>
+    </div>
+    <figcaption><strong>1. Cat list with filters</strong>Filters match the questions an adopter actually asks (children, other cats, flat, age).</figcaption>
+  </figure>
+  <div class="arrow">→</div>
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥</span> <span>☰</span></div></div>
+      <div class="box">Home › Adopt a Cat › Zuzka</div>
+      <div class="img" style="height:110px">portrait</div>
+      <b style="font-size:14px">Zuzka</b>
+      <div class="chips"><span class="chip">affectionate</span><span class="chip">gentle</span></div>
+      <div class="line"></div><div class="line short"></div>
+      <div class="box">Age · Sex · Kids ✓ · Cats ✓ · Flat ✓ · Shelter</div>
+      <span class="btn fill">Book a visit to meet Zuzka</span>
+      <small>No cat leaves on the festival day.</small>
+    </div>
+    <figcaption><strong>2. Cat detail</strong>The primary action passes the cat to the booking form.</figcaption>
+  </figure>
+  <div class="arrow">→</div>
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥</span> <span>☰</span></div></div>
+      <b style="font-size:14px">Book a Quiet Garden visit</b>
+      <div class="box">1. Day <div class="chips"><span class="chip">Fri</span><span class="chip on">Sat</span><span class="chip">Sun</span></div></div>
+      <div class="box">2. Slot
+        <div class="grid2"><span class="chip">14:00 · 3 left</span><span class="chip on">14:30 · 8 left</span><span class="chip" style="text-decoration:line-through">15:00 · Full</span><span class="chip">15:30 · 5 left</span></div></div>
+      <div class="box">3. Details <div class="field">Visitors: 2</div><div class="field">Name: Tomáš (from account)</div><div class="field">Email: tomas@… (from account)</div><div class="field">Cat: Zuzka ▾</div></div>
+      <span class="btn fill">Book visit</span>
+      <div class="ok">✓ Booked: Sat 14:30–15:00, 2 visitors, to meet Zuzka · added to My Programme</div>
+    </div>
+    <figcaption><strong>3. Booking</strong>Capacity is visible per slot; errors are listed in a summary at the top and next to each field. Signed in → name and email are filled in.</figcaption>
+  </figure>
+  <div class="arrow">→</div>
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥ 2</span> <span>☰</span></div></div>
+      <b style="font-size:14px">My Programme</b>
+      <div class="ok">Signed in as Tomáš – saved to your account</div>
+      <div>1 saved event · 1 Quiet Garden visit · no clashes</div>
+      <b>Saturday 7 August</b>
+      <div class="card" style="border-left-color:#4d7c0f"><b>14:30–15:00 Quiet Garden visit</b><small>Quiet Garden · 2 visitors · to meet Zuzka</small><small><span class="chip">Reserved slot</span></small><span class="btn">Cancel</span></div>
+      <div class="card"><b>15:30–16:15 Cat Cafés Done Right</b><small>Purr Pavilion</small><span class="btn fill">♥ Saved</span></div>
+    </div>
+    <figcaption><strong>4. My Programme</strong>The reserved slot is an entry of the personal plan, in the same day timeline as saved events, checked for clashes, exported to .ics and cancellable here.</figcaption>
+  </figure>
+</div>
+<p class="note">Personal plan model: <code>My Programme = saved programme items + Quiet Garden reservations</code>. A reservation stores the venue (Quiet Garden), day, 30-minute slot, number of visitors and the optional cat; booking creates the entry, cancelling removes it and frees the place.</p>
+
+<h2>S3 – Music fan on site: what's on tonight at the main stage</h2>
+<div class="flow">
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥</span> <span>☰</span></div></div>
+      <b>Now &amp; next · Fri 18:00</b>
+      <div class="box"><b>Whisker Stage</b><br>NOW – nothing<br>NEXT 18:30 Ginger &amp; Tuna</div>
+      <div class="box"><b>Purr Pavilion</b><br>NOW Community cats (until 18:45)</div>
+      <div class="box"><b>Yarn Tent</b><br>NOW Needle felting</div>
+      <div class="box"><b>Quiet Garden</b><br>NEXT –</div>
+      <small>→ Full programme for Friday</small>
+    </div>
+    <figcaption><strong>1. Home – Now &amp; next</strong>Answers "what's on right now?" with one tap during the festival.</figcaption>
+  </figure>
+  <div class="arrow">→</div>
+  <figure>
+    <div class="phone">
+      <div class="bar">🐱 Mňau Fest <div><span>🔍</span> <span>👤</span> <span>♥</span> <span>☰</span></div></div>
+      <div class="box">Home › Performers › The Velvet Paws</div>
+      <div class="grid2"><div class="img" style="height:70px">photo</div><div><b>The Velvet Paws</b><br>Music · Prague<br><span class="chip">indie pop</span></div></div>
+      <div class="line"></div><div class="line"></div><div class="line short"></div>
+      <b>At Mňau Fest 2027</b>
+      <div class="card"><b>Fri 20:00 The Velvet Paws</b><small>Whisker Stage</small><span class="btn">♥ Save</span></div>
+      <b>More music</b>
+      <div class="grid2"><div class="img" style="height:40px"></div><div class="img" style="height:40px"></div></div>
+    </div>
+    <figcaption><strong>2. Performer detail</strong>Performances listed with a Save button directly on the detail page.</figcaption>
+  </figure>
+</div>
+
+<h2>Desktop layout (≥ 960 px)</h2>
+<div class="desktop">
+  <div class="bar" style="font-size:13px">🐱 Mňau Fest 2027 <div>Programme · Performers · Venues · Adopt a Cat · Info &nbsp; <span>🔍</span> <span>👤</span> <span>♥ 2</span></div></div>
+  <div class="box">Home › Programme</div>
+  <b style="font-size:16px">Programme</b>
+  <div class="box">Day chips · Venue ▾ · Type ▾ · Audience ▾ · Showing 26 of 64 · [List] [Timetable] · Reset</div>
+  <div class="tt">
+    <div></div><div class="h">Whisker Stage</div><div class="h">Purr Pavilion</div><div class="h">Yarn Tent</div><div class="h">Quiet Garden</div>
+    <div>10:00</div><div></div><div></div><div class="box">Puppet theatre</div><div></div>
+    <div>11:00</div><div class="box">Sing-along</div><div class="box">First cat</div><div class="box">Legends</div><div class="box">Clicker</div>
+    <div>12:00</div><div class="box">Breed showcase</div><div class="box">Senior cats</div><div></div><div></div>
+  </div>
+  <p style="margin:0">Desktop: navigation is visible as a horizontal bar; the programme can switch to a timetable with one column per venue; lists use two columns.</p>
+</div>
+
+<h2>Interactive functions and the user needs they address</h2>
+<table>
+  <thead><tr><th>Function</th><th>User need</th><th>Scenario</th></tr></thead>
+  <tbody>
+    <tr><td>Programme filters (day, venue, type, audience) + list/timetable view</td><td>Find relevant events among 64 on 4 parallel venues</td><td>S1, S3, S4</td></tr>
+    <tr><td>My Programme (saved events + reserved Quiet Garden slots) with clash detection and calendar export</td><td>Plan the visit without missing overlapping events; see bookings in the same plan</td><td>S1, S2, S3</td></tr>
+    <tr><td>Simulated account: sign up / log in / log out (optional)</td><td>Keep the personal plan under one's name and get it back later</td><td>S1, S2</td></tr>
+    <tr><td>Cat filters (children, other cats, flat, age, sex, shelter)</td><td>Find a cat that fits the adopter's home</td><td>S2</td></tr>
+    <tr><td>Quiet Garden booking with live capacity</td><td>Meet the cats without crowding them</td><td>S2</td></tr>
+    <tr><td>Site search with grouped results</td><td>Find a topic without knowing names</td><td>S5, S6</td></tr>
+    <tr><td>Now &amp; next</td><td>Orientation on site, on a phone</td><td>S3</td></tr>
+  </tbody>
+</table>
+</main>
+</body>
+</html>

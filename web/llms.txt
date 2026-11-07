@@ -1,0 +1,38 @@
+# Mňau Fest 2027
+
+> Mňau Fest is a 3-day outdoor festival for cat lovers in Letná Park (Letenské sady), Praha 7, Prague, Czech Republic, on 6–8 August 2027. It offers 64 events with 62 performers: concerts, talks by vets and behaviourists, workshops, cat agility shows, children's theatre and films, plus a reservation-only Quiet Garden where 20 shelter cats can be met for adoption. Visitors' own cats are not admitted.
+
+Note: Mňau Fest is a fictional festival created as a university web-design project.
+
+## Key facts
+
+- Friday 6 August 2027: 14:00–23:00 (Opening Day)
+- Saturday 7 August 2027: 10:00–23:00 (Family & Agility Day)
+- Sunday 8 August 2027: 10:00–20:00 (International Cat Day)
+- Day pass: 290 CZK
+- Weekend pass (3 days): 690 CZK
+- Family weekend pass (2 adults + up to 3 children): 1490 CZK
+- Children under 12: free
+- Address: Letenské sady, 170 00 Praha 7. Nearest tram stop: Letenské náměstí. Metro: Hradčanská (line A).
+- Rules: Visitors' own cats are not admitted. Only registered performing cats and shelter cats are on site. Dogs are not admitted, except assistance dogs. The Quiet Garden is entered by timed reservation only; please keep voices low.
+
+## Main pages
+
+- [Programme](https://mnaufest.example/programme.html): all events, filterable by day, venue, type and audience
+- [Performers](https://mnaufest.example/performers.html): all performers with detail pages
+- [Venues and map](https://mnaufest.example/venues.html)
+- [Adopt a Cat](https://mnaufest.example/adopt.html): shelter cats and the adoption process
+- [Quiet Garden booking](https://mnaufest.example/adopt/quiet-garden.html)
+- [Practical information and FAQ](https://mnaufest.example/info.html)
+- [About and cat welfare charter](https://mnaufest.example/about.html)
+
+## Venues
+
+- [Whisker Stage](https://mnaufest.example/venues/whisker-stage.html): The main open-air stage on the Letná plain: concerts, the opening and closing, cat agility shows and the evening open-air cinema.
+- [Purr Pavilion](https://mnaufest.example/venues/purr-pavilion.html): A covered tent for talks, panels and Q&A sessions with vets, behaviourists, researchers and authors.
+- [Yarn Tent](https://mnaufest.example/venues/yarn-tent.html): Workshops for all ages, puppet and shadow theatre and storytelling. Workshops have limited places and need registration.
+- [Quiet Garden](https://mnaufest.example/venues/quiet-garden.html): A fenced, shaded garden where cats from partner shelters wait for new homes. Entry by timed slot only, to keep the cats calm.
+
+## Data
+
+- [Complete festival data (JSON)](https://mnaufest.example/data/festival.json): festival, venues, performers, programme, shelters and cats with IDs and ISO 8601 times (Europe/Prague, UTC+2)
