@@ -26,7 +26,7 @@ How to run: open `web/index.html` directly in a browser (works from `file://`), 
 | Specification + data | 2 | `project-specification.md`, `data.json/xml` | Fictional cat festival in Letná Park; visitors' own cats not admitted (welfare); 4 venues incl. reservation-only Quiet Garden; 3 key scenarios (S1 family, S2 adopter, S3 music fan) |
 | Prototype | 3 | `prototype/index.html`, `progress-02.md` | Mobile-first; 5 main navigation items + Search and My Programme always visible; no user accounts – personal data stored in the browser |
 | First implementation | 4 | `web/` (162 pages, 7 functions), `progress-03.md`, `presentation-seminar4.html` | Full test round (2 256 width checks, 15 flow tests, contrast); clash note stays on programme cards; micro-animations with `prefers-reduced-motion`; map labels fixed; mobile filter panel put on the backlog |
-| Review-ready version | 5 | complete `web/`, `progress-04.md` | _TODO_ |
+| Review-ready version | 5 | complete `web/`, `progress-04.md`, `presentation-seminar5.html` | Answered the Seminar 4 feedback: timetable is the default view from 768 px and the List/Timetable choice is kept (URL + remembered); Home rebuilt (task shortcuts for S1–S3, day tabs, Now & next → timetable); save, clash and “now” line in the timetable; “Show N events” on phones. Outside validation: W3C Nu (0 errors), axe-core (0 violations, 1 false positive rejected), 2 397 width checks, keyboard tests, JSON-LD vs. visible content |
 | Final version | after 6 | `web/`, `documentation.md` | Cross-review changes (see 1.3) |
 
 ### 1.2 Changes compared with the specification (Seminar 2)
@@ -42,6 +42,8 @@ The final website follows the specification; the changes below are small and jus
 | Images changed from planned `.webp` photos to SVG illustrations | Consistent style, tiny file size, generated without copyright problems | Course rule: all images AI-generated or free |
 | Added an optional **simulated sign-up / log-in** (`account.html`, account icon in the header) to the IA and to scenarios S1/S2 | The IA had no login step; the account keeps My Programme under the user's name. It stays optional so guests are not blocked; it is simulated (localStorage) because the site must be client-only | Teacher feedback on the Seminar 2 deliverable |
 | **Quiet Garden reservations became entries of the personal plan**: booking adds a reserved-slot card to the My Programme day timeline (clash check, .ics, cancel); reservations store `venueId` | The spec had no booking → My Programme relationship although S2 expected the booking to be visible there | Teacher feedback on the Seminar 2 deliverable; a team member noticed the step was missing in the S2 wireframe |
+| **Timetable is the default programme view** on screens ≥ 768 px; the chosen view is kept in the URL and remembered | Overlaps between 4 parallel venues are easier to see; reopening the programme lost the choice | Teacher feedback on Seminar 4 |
+| **Home: “Plan your visit”** shortcuts (one per key scenario) and **day tabs** instead of fixed highlights; tickets/welfare merged into “at a glance” | Visitors with one of the three main goals reach the result in one tap; duplicated facts removed. IA unchanged (no new section) | Teacher feedback on Seminar 4 (“move from prototype to the real web”) |
 | _TODO: further changes_ | | |
 
 ### 1.3 Changes after Seminar 6 (cross-review)
