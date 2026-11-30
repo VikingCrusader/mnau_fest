@@ -70,6 +70,7 @@
   // Simulated accounts (client-only demo, no backend): the signed-in user and each user's stored plan.
   const ACCOUNT = 'mnau.account.v1';    // { name, email } or null
   const USERS = 'mnau.users.v1';        // { [email]: { name, createdAt, plan: { saved, bookings } } }
+  const VIEW = 'mnau.programmeView.v1'; // last programme view the visitor chose: 'timetable' | 'list'
   const getSaved = () => store.get(SAVED, []).filter((id) => EVENTS[id]);
   const getBookings = () => store.get(BOOKINGS, []).filter((b) => b && DAYS[b.day]);
   const getAccount = () => store.get(ACCOUNT, null);
@@ -339,7 +340,12 @@
     if (!form || !list) return;
     const cards = $$('.event-card', list);
     const params = new URLSearchParams(location.search);
-    let view = params.get('view') === 'timetable' ? 'timetable' : 'list';
+    // View: the URL wins (shared link, Back), then the visitor's last choice, then the default.
+    // Default = timetable (parallel venues at a glance); on narrow phones the list, because
+    // four venue columns do not fit and the timetable would need sideways scrolling.
+    const VIEWS = ['timetable', 'list'];
+    const defaultView = () => (matchMedia('(min-width: 48em)').matches ? 'timetable' : 'list');
+    let view = [params.get('view'), store.get(VIEW, null)].find((v) => VIEWS.includes(v)) || defaultView();
 
     const dayRadio = form.querySelector(`input[name="day"][value="${CSS.escape(params.get('day') || '')}"]`);
     if (dayRadio) dayRadio.checked = true;
@@ -387,9 +393,10 @@
 
     function apply() {
       const f = read();
-      if (view === 'timetable' && !f.day) { // a timetable shows one day at a time
-        form.querySelector('input[name="day"][value="fri"]').checked = true;
-        f.day = 'fri';
+      form.classList.toggle('is-timetable', view === 'timetable');
+      if (view === 'timetable' && !f.day) { // a timetable shows one day at a time ("All days" is hidden)
+        f.day = Object.keys(DAYS)[0];
+        form.querySelector(`input[name="day"][value="${f.day}"]`).checked = true;
       }
       let shown = 0;
       cards.forEach((card) => {
@@ -408,14 +415,14 @@
       $$('[data-view]', form).forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
       const q = new URLSearchParams();
       Object.entries(f).forEach(([k, v]) => { if (v) q.set(k, v); });
-      if (view !== 'list') q.set('view', view);
+      q.set('view', view); // always in the URL, like the filters, so Back / reload / shared links keep it
       setQuery(q);
     }
 
     form.addEventListener('change', apply);
     form.addEventListener('submit', (ev) => ev.preventDefault());
     form.addEventListener('reset', () => setTimeout(apply));
-    $$('[data-view]', form).forEach((b) => b.addEventListener('click', () => { view = b.dataset.view; apply(); }));
+    $$('[data-view]', form).forEach((b) => b.addEventListener('click', () => { view = b.dataset.view; store.set(VIEW, view); apply(); }));
     $$('[data-reset-filters]').forEach((b) => b.addEventListener('click', () => form.reset()));
     apply();
   }

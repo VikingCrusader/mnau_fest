@@ -204,6 +204,8 @@ legend { padding: 0; margin-bottom: .4rem; }
 .filter-footer { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
 .result-count { margin: 0 auto 0 0; font-weight: 700; }
 .view-toggle { display: inline-flex; gap: .25rem; }
+/* the timetable shows one day at a time, so "All days" is not offered there */
+.filters.is-timetable #day-all, .filters.is-timetable label[for="day-all"] { display: none; }
 
 /* ---------- page sections ---------- */
 .page-head { padding-top: 1.25rem; }
