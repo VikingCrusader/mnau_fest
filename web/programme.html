@@ -43,7 +43,7 @@
 <main id="main" tabindex="-1">
 <div class="container page-head">
   <h1>Programme</h1>
-  <p class="lead">64 events on 4 venues over 3 days. Filter by day, venue, type or audience and save events to <a href="my-programme.html">My Programme</a>.</p>
+  <p class="lead">64 events, 4 venues, 3 days. Tap the heart to save events to <a href="my-programme.html">My Programme</a>; clashes are marked.</p>
 </div>
 <div class="container programme-layout">
   <form id="programme-filters" class="filters js-only" aria-label="Programme filters">
@@ -63,9 +63,11 @@
         <button type="button" class="btn btn-small" data-view="timetable" aria-pressed="false">Timetable</button>
       </div>
       <button type="reset" class="btn btn-ghost btn-small">Reset filters</button>
+      <a class="btn btn-primary btn-small results-jump" href="#results" data-results-jump>Show results</a>
     </div>
   </form>
-  <div id="programme-list"><section class="day-section" data-day-section="fri" aria-labelledby="h-fri">
+  <div id="results" class="programme-results" tabindex="-1">
+    <div id="programme-list"><section class="day-section" data-day-section="fri" aria-labelledby="h-fri">
   <h2 id="h-fri">Friday 6 August <span class="day-theme">Opening Day · 14:00–23:00</span></h2>
   <ol class="event-list"><li><article class="event-card venue-yarn-tent" data-id="e012" data-day="fri" data-venue="v-yarn" data-category="workshop" data-audience="all">
   <p class="event-time"><time datetime="2027-08-06T14:30:00+02:00">14:30</time>–<time datetime="2027-08-06T16:00:00+02:00">16:00</time></p>
@@ -459,10 +461,11 @@
   <button type="button" class="save-btn js-only" data-save="e050"><svg class="icon icon-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.4-4.5-9.3-9C1.3 8.2 3.3 4.5 6.9 4.5c2 0 3.4 1 4.2 2.3.8-1.3 2.2-2.3 4.2-2.3 3.6 0 5.6 3.7 4.2 7-1.9 4.5-9.3 9-9.3 9z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span class="save-label">Save</span><span class="visually-hidden"> – Closing Concert: Midnight Tabby Quartet feat. Mia Kovářová</span></button>
 </article></li></ol>
 </section></div>
-  <div id="timetable" class="timetable-wrap" hidden></div>
-  <div id="no-results" class="empty" hidden>
-    <p>No events match these filters.</p>
-    <button type="button" class="btn" data-reset-filters>Reset filters</button>
+    <div id="timetable" class="timetable-wrap" hidden></div>
+    <div id="no-results" class="empty" hidden>
+      <p>No events match these filters.</p>
+      <button type="button" class="btn" data-reset-filters>Reset filters</button>
+    </div>
   </div>
 </div>
 </main>

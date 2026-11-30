@@ -472,6 +472,8 @@
         sec.hidden = !$$('.event-list > li', sec).some((li) => !li.hidden);
       });
       count.textContent = `Showing ${shown} of ${plural(D.programme.length, 'event', 'events')}`;
+      // Seminar 5: on phones the filter panel fills the first screen – a jump link to the results (S4 backlog)
+      $$('[data-results-jump]', form).forEach((a) => { a.textContent = shown ? `Show ${plural(shown, 'event', 'events')} ↓` : 'No results ↓'; });
       empty.hidden = shown !== 0;
       list.hidden = view !== 'list' || shown === 0;
       tt.hidden = view !== 'timetable' || shown === 0;
