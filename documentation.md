@@ -39,7 +39,7 @@ The final website follows the specification; the changes below are small and jus
 | Added a **timetable view** (one column per venue) next to the list view | With 4 parallel venues, the list alone made overlaps hard to see | _TODO: e.g. prototype walkthrough of S1 in Seminar 3_ |
 | Added **calendar export (.ics)** to event detail and My Programme | Visitors want the plan in their own calendar app | _TODO: e.g. feedback in seminar / own testing_ |
 | Added `entity` (person/group) to performers and `slug` to venues in the data | Needed for correct schema.org types (Person / MusicGroup / PerformingGroup) and URLs | Implementation of structured data |
-| Images changed from planned `.webp` photos to SVG illustrations | Consistent style, tiny file size, generated without copyright problems | Course rule: all images AI-generated or free |
+| Images: first SVG illustrations (Seminars 3–4), then **AI-generated images** for the hero, the 4 venues and the 20 cats (Seminar 5); performers stay SVG cat avatars | SVGs were quick placeholders; the teacher's Seminar 4 feedback asked to move “from prototype to the real web”. No photo-realistic portraits of fictional people | Teacher feedback on Seminar 4; course rule: images AI-generated or free. Checks and decisions per image: `ai-images/README.md` |
 | Added an optional **simulated sign-up / log-in** (`account.html`, account icon in the header) to the IA and to scenarios S1/S2 | The IA had no login step; the account keeps My Programme under the user's name. It stays optional so guests are not blocked; it is simulated (localStorage) because the site must be client-only | Teacher feedback on the Seminar 2 deliverable |
 | **Quiet Garden reservations became entries of the personal plan**: booking adds a reserved-slot card to the My Programme day timeline (clash check, .ics, cancel); reservations store `venueId` | The spec had no booking → My Programme relationship although S2 expected the booking to be visible there | Teacher feedback on the Seminar 2 deliverable; a team member noticed the step was missing in the S2 wireframe |
 | **Timetable is the default programme view** on screens ≥ 768 px; the chosen view is kept in the URL and remembered | Overlaps between 4 parallel venues are easier to see; reopening the programme lost the choice | Teacher feedback on Seminar 4 |
@@ -171,7 +171,8 @@ _TODO: who did what, how you divided tasks, how you communicated and merged work
 ### 4.1 Tools
 
 - **Claude Code** (Anthropic, model Claude Opus 5.5) in the terminal: reading the course requirements, proposing the theme, writing the specification draft, data and code, running checks and testing the website in Chrome.
-- _TODO: other tools (image generators, ChatGPT, Copilot, …) if used._
+- Image generator: _TODO: name of the tool the team used_ – hero, venue pictures and cat portraits; prompts generated from `data.json` (`tools/images/make_prompts.py`), every result checked by us (`ai-images/README.md`).
+- _TODO: other tools (ChatGPT, Copilot, …) if used._
 
 ### 4.2 What AI was used for – representative prompts
 
