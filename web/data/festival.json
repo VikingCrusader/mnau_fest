@@ -2358,7 +2358,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "Prefers quiet company and regular routines.",
-      "image": "images/cats/rudla.svg"
+      "image": "images/cats/rudla.webp"
     },
     {
       "id": "c14",
@@ -2376,7 +2376,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "Bonded with Max - they should be adopted together.",
-      "image": "images/cats/bella.svg"
+      "image": "images/cats/bella.webp"
     },
     {
       "id": "c15",
@@ -2394,7 +2394,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "Bonded with Bella - they should be adopted together.",
-      "image": "images/cats/max.svg"
+      "image": "images/cats/max.webp"
     },
     {
       "id": "c16",
@@ -2412,7 +2412,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "Climbs everything; needs a tall scratching tree.",
-      "image": "images/cats/juno.svg"
+      "image": "images/cats/juno.webp"
     },
     {
       "id": "c17",
@@ -2430,7 +2430,7 @@
       "goodWithCats": false,
       "apartmentSuitable": true,
       "story": "Has diabetes under control; needs daily insulin.",
-      "image": "images/cats/oskar.svg"
+      "image": "images/cats/oskar.webp"
     },
     {
       "id": "c18",
@@ -2448,7 +2448,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "Came from a hoarding case; slowly learning to trust.",
-      "image": "images/cats/nela.svg"
+      "image": "images/cats/nela.webp"
     },
     {
       "id": "c19",
@@ -2466,7 +2466,7 @@
       "goodWithCats": true,
       "apartmentSuitable": false,
       "story": "Former outdoor cat who still loves a garden.",
-      "image": "images/cats/hugo.svg"
+      "image": "images/cats/hugo.webp"
     },
     {
       "id": "c20",
@@ -2484,7 +2484,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "The oldest cat at the festival and the friendliest.",
-      "image": "images/cats/ema.svg"
+      "image": "images/cats/ema.webp"
     }
   ]
 }
