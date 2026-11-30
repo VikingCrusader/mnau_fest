@@ -25,7 +25,7 @@ How to run: open `web/index.html` directly in a browser (works from `file://`), 
 |---|---|---|---|
 | Specification + data | 2 | `project-specification.md`, `data.json/xml` | Fictional cat festival in Letná Park; visitors' own cats not admitted (welfare); 4 venues incl. reservation-only Quiet Garden; 3 key scenarios (S1 family, S2 adopter, S3 music fan) |
 | Prototype | 3 | `prototype/index.html`, `progress-02.md` | Mobile-first; 5 main navigation items + Search and My Programme always visible; no user accounts – personal data stored in the browser |
-| First implementation | 4 | `web/` (home, programme, navigation), `progress-03.md` | _TODO: what was implemented at this point_ |
+| First implementation | 4 | `web/` (162 pages, 7 functions), `progress-03.md`, `presentation-seminar4.html` | Full test round (2 256 width checks, 15 flow tests, contrast); clash note stays on programme cards; micro-animations with `prefers-reduced-motion`; map labels fixed; mobile filter panel put on the backlog |
 | Review-ready version | 5 | complete `web/`, `progress-04.md` | _TODO_ |
 | Final version | after 6 | `web/`, `documentation.md` | Cross-review changes (see 1.3) |
 

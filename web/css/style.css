@@ -484,6 +484,21 @@ details p { padding: 0 1rem 1rem; margin: 0; }
 .toast.is-visible { transform: translate(-50%, 0); opacity: 1; }
 .toast.is-warning { background: #881337; }
 
+/* ---------- micro-interactions (Seminar 4) – short, purposeful, off with prefers-reduced-motion ---------- */
+@keyframes heart-pop { 0% { transform: scale(1); } 40% { transform: scale(1.35); } 100% { transform: scale(1); } }
+@keyframes badge-bump { 0% { transform: scale(1); } 35% { transform: scale(1.4); } 100% { transform: scale(1); } }
+@keyframes slide-down { from { opacity: 0; transform: translateY(-.5rem); } to { opacity: 1; transform: none; } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+.save-btn.is-popping .icon-heart { animation: heart-pop .35s ease-out; }
+.badge.is-bumping { animation: badge-bump .4s ease-out; }
+.clash-note[data-live-clash] { animation: fade-in .3s ease-out; }
+.js .main-nav.is-open { animation: slide-down .18s ease-out; }
+@media (min-width: 60em) { .js .main-nav.is-open { animation: none; } }
+@media (hover: hover) {
+  .card, .event-card { transition: transform .15s ease, box-shadow .15s ease; }
+  .card:hover, .event-card:hover { transform: translateY(-2px); box-shadow: 0 2px 4px rgb(34 25 46 / 8%), 0 10px 24px rgb(34 25 46 / 10%); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; scroll-behavior: auto !important; }
 }

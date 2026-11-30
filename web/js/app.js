@@ -122,6 +122,14 @@
     toastTimer = setTimeout(() => el.classList.remove('is-visible'), warning ? 7000 : 4000);
   }
 
+  // Restart a CSS animation class (micro-interactions; disabled by prefers-reduced-motion in CSS).
+  function replayAnimation(el, cls) {
+    el.classList.remove(cls);
+    void el.offsetWidth; // reflow so the animation can start again
+    el.classList.add(cls);
+    el.addEventListener('animationend', () => el.classList.remove(cls), { once: true });
+  }
+
   // ---------------------------------------------------------------- My Programme state
   function updateButtons() {
     const saved = new Set(getSaved());
@@ -132,8 +140,24 @@
       if (label) label.textContent = on ? 'Saved' : 'Save';
     });
     $$('.tt-event').forEach((el) => el.classList.toggle('is-saved', saved.has(el.dataset.id)));
+    // Seminar 4: keep the clash visible on the card itself (the toast disappears after a few seconds
+    // or is replaced by the next save). My Programme renders its own notes, so only "live" notes are managed here.
+    const items = planItems();
+    $$('.event-card[data-id]').forEach((card) => {
+      if ($('.clash-note:not([data-live-clash])', card) || !EVENTS[card.dataset.id]) return;
+      const clashes = saved.has(card.dataset.id) ? clashesWith(eventItem(EVENTS[card.dataset.id]), items) : [];
+      const old = $('[data-live-clash]', card);
+      const html = clashNoteHTML(clashes).replace('<p class="clash-note"', '<p class="clash-note" data-live-clash');
+      if (old && old.outerHTML === html) return;
+      if (old) old.remove();
+      if (html) card.insertAdjacentHTML('beforeend', html);
+    });
     const count = saved.size + getBookings().length;
-    $$('[data-saved-count]').forEach((badge) => { badge.textContent = count; badge.hidden = count === 0; });
+    $$('[data-saved-count]').forEach((badge) => {
+      const changed = badge.textContent !== String(count);
+      badge.textContent = count; badge.hidden = count === 0;
+      if (changed && !badge.hidden) replayAnimation(badge, 'is-bumping');
+    });
     const acc = getAccount();
     $$('[data-account-link]').forEach((a) => a.classList.toggle('is-signed-in', !!acc));
     $$('[data-account-label]').forEach((el) => { el.textContent = acc ? `Account (signed in as ${acc.name})` : 'Log in or sign up'; });
@@ -874,7 +898,11 @@ ${clashing ? `<span class="clash-count">${clashing} items in your plan overlap â
   // ---------------------------------------------------------------- global listeners & start
   document.addEventListener('click', (ev) => {
     const save = ev.target.closest('[data-save]');
-    if (save) { toggleSaved(save.dataset.save); return; }
+    if (save) {
+      toggleSaved(save.dataset.save);
+      if (save.classList.contains('is-saved')) replayAnimation(save, 'is-popping');
+      return;
+    }
     const ics = ev.target.closest('[data-ics]');
     if (ics) { downloadICS([EVENTS[ics.dataset.ics]], [], `mnau-fest-${ics.dataset.ics}.ics`); return; }
     const cancel = ev.target.closest('[data-cancel-booking]');
