@@ -2214,7 +2214,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "Shy at first, very loving once he trusts you.",
-      "image": "images/cats/uhlik.svg"
+      "image": "images/cats/uhlik.webp"
     },
     {
       "id": "c06",
@@ -2232,7 +2232,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "Gets along with everyone, including other cats.",
-      "image": "images/cats/micka.svg"
+      "image": "images/cats/micka.webp"
     },
     {
       "id": "c07",
@@ -2250,7 +2250,7 @@
       "goodWithCats": false,
       "apartmentSuitable": false,
       "story": "An explorer who would love a safe outdoor enclosure.",
-      "image": "images/cats/ferda.svg"
+      "image": "images/cats/ferda.webp"
     },
     {
       "id": "c08",
@@ -2268,7 +2268,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "Deaf from birth; communicates well with hand signals.",
-      "image": "images/cats/kiki.svg"
+      "image": "images/cats/kiki.webp"
     },
     {
       "id": "c09",
