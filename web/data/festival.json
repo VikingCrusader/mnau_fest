@@ -250,7 +250,7 @@
         "singer-songwriter"
       ],
       "bio": "A singer-songwriter writing quiet, personal songs in Czech and English.",
-      "image": "images/performers/mia-kovarova.svg"
+      "image": "images/performers/mia-kovarova.webp"
     },
     {
       "id": "p06",
@@ -382,7 +382,7 @@
         "ambient"
       ],
       "bio": "A low-volume ambient project composed with animal behaviourists to be calming for cats.",
-      "image": "images/performers/soft-paw-ambient.svg"
+      "image": "images/performers/soft-paw-ambient.webp"
     },
     {
       "id": "p16",
@@ -396,7 +396,7 @@
         "comedy"
       ],
       "bio": "A loud and funny garage rock band with songs about vets, hoovers and 3 a.m. zoomies.",
-      "image": "images/performers/hairball-heroes.svg"
+      "image": "images/performers/hairball-heroes.webp"
     },
     {
       "id": "p17",
@@ -410,7 +410,7 @@
         "Q&A"
       ],
       "bio": "A small-animal vet with 20 years of practice who answers visitors' questions about everyday cat health.",
-      "image": "images/performers/mvdr-jana-horakova.svg"
+      "image": "images/performers/mvdr-jana-horakova.webp"
     },
     {
       "id": "p18",
@@ -423,7 +423,7 @@
         "behaviour"
       ],
       "bio": "A feline behaviourist who helps owners understand stress, scratching and litter-box problems.",
-      "image": "images/performers/dr-martin-simek.svg"
+      "image": "images/performers/dr-martin-simek.webp"
     },
     {
       "id": "p19",
@@ -450,7 +450,7 @@
         "adoption"
       ],
       "bio": "Manager of Tlapka Rescue Praha, one of the festival's partner shelters.",
-      "image": "images/performers/petr-novotny.svg"
+      "image": "images/performers/petr-novotny.webp"
     },
     {
       "id": "p21",
@@ -478,7 +478,7 @@
         "children"
       ],
       "bio": "An author of children's books about a tabby cat living on Letná.",
-      "image": "images/performers/klara-benesova.svg"
+      "image": "images/performers/klara-benesova.webp"
     },
     {
       "id": "p23",
@@ -901,7 +901,7 @@
         "storytelling"
       ],
       "bio": "A storyteller who brings Czech and world cat legends to life.",
-      "image": "images/performers/magda-hruba.svg"
+      "image": "images/performers/magda-hruba.webp"
     },
     {
       "id": "p55",
@@ -914,7 +914,7 @@
         "clown"
       ],
       "bio": "A clown show about a cat who wants to become a circus star.",
-      "image": "images/performers/klaun-mica.svg"
+      "image": "images/performers/klaun-mica.webp"
     },
     {
       "id": "p56",
@@ -927,7 +927,7 @@
         "shadow theatre"
       ],
       "bio": "Shadow theatre with paper cats, coloured lights and live music.",
-      "image": "images/performers/kittycat-shadow-theatre.svg"
+      "image": "images/performers/kittycat-shadow-theatre.webp"
     },
     {
       "id": "p57",
@@ -940,7 +940,7 @@
         "mime"
       ],
       "bio": "A wordless mime show that works for children of any language.",
-      "image": "images/performers/teatro-gatto.svg"
+      "image": "images/performers/teatro-gatto.webp"
     },
     {
       "id": "p58",
@@ -953,7 +953,7 @@
         "dance"
       ],
       "bio": "A children's dance group with a choreography inspired by cat movements.",
-      "image": "images/performers/mali-mnaukari.svg"
+      "image": "images/performers/mali-mnaukari.webp"
     },
     {
       "id": "p59",
@@ -966,7 +966,7 @@
         "documentary"
       ],
       "bio": "Director of the documentary 'Rooftop Kingdom' about the community cats of Prague.",
-      "image": "images/performers/lucie-pavlikova.svg"
+      "image": "images/performers/lucie-pavlikova.webp"
     },
     {
       "id": "p60",
@@ -979,7 +979,7 @@
         "short film"
       ],
       "bio": "Director of 'The Ferry Cat', a short film about a cat living on a Danish ferry.",
-      "image": "images/performers/henrik-srensen.svg"
+      "image": "images/performers/henrik-srensen.webp"
     },
     {
       "id": "p61",
@@ -992,7 +992,7 @@
         "animation"
       ],
       "bio": "An animation studio creating short cat cartoons for families.",
-      "image": "images/performers/mourek-motion.svg"
+      "image": "images/performers/mourek-motion.webp"
     },
     {
       "id": "p62",
@@ -1005,7 +1005,7 @@
         "short film"
       ],
       "bio": "Director of 'Night Shift', a short film about a convenience-store cat in Seoul.",
-      "image": "images/performers/ji-woo-park.svg"
+      "image": "images/performers/ji-woo-park.webp"
     }
   ],
   "programme": [
