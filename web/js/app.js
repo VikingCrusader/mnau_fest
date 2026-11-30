@@ -317,6 +317,7 @@
   }
 
   function initHome() {
+    initDayTabs();
     const box = $('#now-next');
     if (!box) return;
     const { now, demo } = festivalNow();
@@ -337,7 +338,45 @@
     const note = demo
       ? '<p class="demo-note">Preview: the festival takes place 6–8 August 2027. This is what you would see on <strong>Friday at 18:00</strong>.</p>'
       : `<p class="demo-note">${dayLong(day.id)}, ${now.slice(11)} Prague time</p>`;
-    box.innerHTML = `${note}<ul class="nn-grid">${cards}</ul><p><a href="${ROOT}programme.html?day=${day.id}">Full programme for ${dayLong(day.id)}</a></p>`;
+    // Seminar 5: jump straight into the timetable at this moment (the preview passes its time as ?now=)
+    const tt = `${ROOT}programme.html?day=${day.id}&view=timetable${demo ? `&now=${now}` : ''}`;
+    box.innerHTML = `${note}<ul class="nn-grid">${cards}</ul><p><a class="btn btn-secondary btn-small" href="${tt}">${dayLong(day.id)} in the timetable</a></p>`;
+  }
+
+  // ---------------------------------------------------------------- home: "What's on each day" tabs
+  // WAI-ARIA Authoring Practices "Tabs" pattern: one Tab stop, arrow keys / Home / End move between days.
+  // Without JS all three day panels are shown one after another (the tab buttons are .js-only).
+  function initDayTabs() {
+    const root = $('[data-day-tabs]');
+    if (!root) return;
+    const tabs = $$('[role="tab"]', root);
+    tabs.forEach((t) => { // panels become tab panels only when the tabs work
+      const panel = $(`#${t.getAttribute('aria-controls')}`);
+      panel.setAttribute('role', 'tabpanel');
+      panel.setAttribute('aria-labelledby', t.id);
+      panel.tabIndex = 0;
+    });
+    const select = (tab, focus) => {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        $(`#${t.getAttribute('aria-controls')}`).hidden = !on;
+      });
+      if (focus) tab.focus();
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => select(tab, false));
+      tab.addEventListener('keydown', (ev) => {
+        const to = { ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: tabs.length - 1 }[ev.key];
+        if (to === undefined) return;
+        ev.preventDefault();
+        select(tabs[(to + tabs.length) % tabs.length], true);
+      });
+    });
+    const { now, demo } = festivalNow();
+    const today = !demo && D.festival.days.find((d) => d.date === now.slice(0, 10));
+    select($(`#tab-${today ? today.id : Object.keys(DAYS)[0]}`, root) || tabs[0], false);
   }
 
   // ---------------------------------------------------------------- programme: filters + timetable

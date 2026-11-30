@@ -232,11 +232,43 @@ legend { padding: 0; margin-bottom: .4rem; }
 .glance dt { font-weight: 800; color: var(--primary-dark); }
 .glance dd { margin: 0; }
 
-.day-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
-@media (min-width: 40em) { .day-grid { grid-template-columns: repeat(3, 1fr); } }
-.day-card { height: 100%; background: var(--surface); border-radius: var(--radius); padding: 1rem 1.25rem; box-shadow: var(--shadow); border-top: 6px solid var(--primary); }
-.day-card h3 { margin-bottom: .2rem; }
-.day-card p { margin: 0; }
+/* ---------- home: visitor paths (Seminar 5) — one card per key scenario, the whole card is the link */
+.path-grid { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
+@media (min-width: 48em) { .path-grid { grid-template-columns: repeat(3, 1fr); } }
+.path-card {
+  position: relative; height: 100%; display: flex; flex-direction: column; padding: 1.1rem 1.25rem;
+  background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); border-top: 6px solid var(--path-color);
+}
+.path-kids { --path-color: var(--v-yarn); }
+.path-adopt { --path-color: var(--v-quiet); }
+.path-music { --path-color: var(--v-whisker); }
+.path-card h3 { margin: 0 0 .35rem; }
+.path-card h3 a { color: var(--ink); text-decoration: none; }
+.path-card h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); } /* stretched link */
+.path-card h3 a::before { content: "→ "; color: var(--path-color); }
+.path-card:hover h3 a { text-decoration: underline; }
+.path-card:focus-within { outline: 3px solid var(--focus); outline-offset: 2px; }
+.path-card h3 a:focus-visible { outline: none; }
+.path-card p { margin: 0 0 .5rem; }
+.path-count { margin-top: auto !important; font-weight: 700; color: var(--muted); }
+
+/* ---------- home: "What's on each day" tabs (Seminar 5) */
+.tablist { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; margin-bottom: 1rem; }
+.tablist [role="tab"] {
+  display: flex; flex-direction: column; align-items: flex-start; min-height: 44px; padding: .55rem .8rem;
+  border: 2px solid var(--line); border-radius: var(--radius-small); background: var(--surface);
+  color: var(--ink); font: inherit; text-align: left; cursor: pointer;
+}
+.tablist [role="tab"]:hover { border-color: var(--ink); }
+.tablist [role="tab"][aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+.tablist [role="tab"]:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.tab-day { font-weight: 800; }
+.tab-theme { font-size: .82rem; opacity: .85; }
+@media (max-width: 29.99em) { .tab-theme { display: none; } }
+.no-js .day-panel + .day-panel { margin-top: 2rem; } /* without JS the days are stacked */
+.day-panel h3 { margin-bottom: .1rem; }
+.day-meta { margin: 0 0 .75rem; color: var(--muted); }
+.day-links { margin-top: .75rem; }
 .day-theme { color: var(--muted); font-size: .95rem; font-weight: 600; }
 
 .two-col { display: grid; gap: 2rem; }
