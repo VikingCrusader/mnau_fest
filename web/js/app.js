@@ -147,7 +147,7 @@
       el.classList.toggle('is-saved', on);
       const clashes = on && EVENTS[el.dataset.id] ? clashesWith(eventItem(EVENTS[el.dataset.id]), plan) : [];
       const old = $('.tt-clash', el);
-      if (clashes.length && !old) $('a', el).insertAdjacentHTML('afterend', '<span class="tt-clash">Clash</span>');
+      if (clashes.length && !old) $('time', el).insertAdjacentHTML('afterend', ' <span class="tt-clash">Clash</span>');
       if (!clashes.length && old) old.remove();
       el.classList.toggle('has-clash', clashes.length > 0);
     });
@@ -435,7 +435,7 @@
           const r1 = (toMin(hm(e.start)) - open) / STEP + 3;
           const r2 = (toMin(hm(e.end)) - open) / STEP + 3;
           // Seminar 5: save straight from the timetable (same delegated [data-save] handler as the list)
-          parts.push(`<div class="tt-event venue-${VENUES[e.venueId].slug}${saved.has(e.id) ? ' is-saved' : ''}" data-id="${e.id}" style="grid-column:${venueIndex(e.venueId) + 2};grid-row:${r1} / ${r2}"><time datetime="${e.start}">${hm(e.start)}–${hm(e.end)}</time><a href="${url.event(e)}">${escapeHTML(e.title)}</a><button type="button" class="save-btn save-icon" data-save="${e.id}">${HEART}<span class="visually-hidden"><span class="save-label">Save</span> – ${escapeHTML(e.title)}</span></button></div>`);
+          parts.push(`<div class="tt-event venue-${VENUES[e.venueId].slug}${saved.has(e.id) ? ' is-saved' : ''}" data-id="${e.id}" style="grid-column:${venueIndex(e.venueId) + 2};grid-row:${r1} / ${r2};--lines:${Math.max(1, Math.min(3, r2 - r1 - 1))}"><time datetime="${e.start}">${hm(e.start)}–${hm(e.end)}</time><a href="${url.event(e)}" title="${escapeHTML(e.title)}">${escapeHTML(e.title)}</a><button type="button" class="save-btn save-icon" data-save="${e.id}">${HEART}<span class="visually-hidden"><span class="save-label">Save</span> – ${escapeHTML(e.title)}</span></button></div>`);
         });
       // "Now" line when the shown day is today and the festival is open (testable with ?now=2027-08-06T18:00)
       const { now, demo } = festivalNow();
@@ -450,7 +450,7 @@
         }
       }
       tt.innerHTML = `<p class="tt-note">${dayLong(f.day)}, ${day.opens}–${day.closes}. Tap the heart to save an event; saved events are outlined and clashes are marked.${nowNote} On small screens, scroll sideways to see all venues.</p>
-<div class="timetable" style="--cols:${venues.length};grid-template-columns:4rem repeat(${venues.length}, minmax(10rem, 1fr));grid-template-rows:auto .75rem repeat(${rows}, 1.4rem)">${parts.join('')}</div>`;
+<div class="timetable" style="--cols:${venues.length};grid-template-columns:4rem repeat(${venues.length}, minmax(11rem, 1fr));grid-template-rows:auto .75rem repeat(${rows}, 1.4rem)">${parts.join('')}</div>`;
       updateButtons();
     }
 

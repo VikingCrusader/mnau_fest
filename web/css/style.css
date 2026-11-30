@@ -132,6 +132,11 @@ ul, ol { padding-left: 1.25rem; }
 @media (max-width: 25.8em) {
   .menu-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
+/* Seminar 5 sweep: at 320–359 px the four 44 px header buttons wrapped to a second row.
+   Keep the 44 px targets; hide the wordmark visually (still the link's accessible name), the cat logo stays. */
+@media (max-width: 22.45em) {
+  .logo > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
 
 @media (min-width: 60em) {
   .menu-toggle { display: none; }
@@ -306,7 +311,7 @@ legend { padding: 0; margin-bottom: .4rem; }
 .event-time { margin: 0; font-weight: 800; font-variant-numeric: tabular-nums; }
 .event-day { color: var(--muted); font-weight: 600; }
 .event-title { margin: .1rem 0 .2rem; font-size: 1.1rem; }
-.event-title a { color: var(--ink); text-decoration-thickness: 1px; }
+.event-title a { color: var(--ink); text-decoration-thickness: 1px; display: inline-block; padding-block: .15rem; } /* ≥ 24 px target (WCAG 2.2 SC 2.5.8, found by axe) */
 .event-title a:hover { color: var(--primary-dark); }
 .event-meta { margin: 0 0 .5rem; color: var(--muted); font-size: .95rem; }
 .venue-name { color: var(--ink); font-weight: 700; }
@@ -406,7 +411,7 @@ legend { padding: 0; margin-bottom: .4rem; }
 /* ---------- timetable ---------- */
 .timetable-wrap { overflow-x: auto; margin-bottom: 2rem; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
 .timetable-wrap:focus-visible { outline-offset: -3px; }
-.timetable { display: grid; position: relative; min-width: calc(4rem + var(--cols) * 10.5rem); padding: 0 .5rem .5rem 0; }
+.timetable { display: grid; position: relative; min-width: calc(4rem + var(--cols) * 11.5rem); padding: 0 .5rem .5rem 0; }
 .tt-head { position: sticky; top: 0; z-index: 2; padding: .6rem .5rem; background: var(--surface); border-bottom: 3px solid var(--venue-color); font-weight: 800; }
 .tt-time { padding-right: .4rem; text-align: right; color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; transform: translateY(-.55em); }
 .tt-line { border-top: 1px dashed var(--line); }
@@ -420,6 +425,11 @@ legend { padding: 0; margin-bottom: .4rem; }
 /* Seminar 5: save from the timetable — icon-only heart, 32 px (WCAG 2.2 target size minimum is 24 px) */
 .save-btn.save-icon { position: absolute; top: .2rem; right: .2rem; min-height: 0; width: 2rem; height: 2rem; padding: 0; justify-content: center; }
 .save-btn.save-icon .icon-heart { width: 1rem; height: 1rem; }
+.save-btn.save-icon:focus-visible { outline-offset: -3px; } /* the event block clips overflow: keep the ring inside */
+/* titles get as many lines as the block has room for (--lines from JS: 30 min = 1 … ≥ 60 min = 3);
+   the full title stays in the link text and its tooltip */
+.tt-event time { display: inline; }
+.tt-event a { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: var(--lines, 3); line-clamp: var(--lines, 3); overflow: hidden; }
 .tt-event.has-clash { background-image: repeating-linear-gradient(135deg, transparent 0 8px, rgb(180 83 9 / .12) 8px 16px); }
 .tt-clash { display: inline-block; margin-left: .3rem; padding: 0 .35rem; border-radius: 4px; background: #92400e; color: #fff; font-size: .72rem; font-weight: 700; }
 /* sticky time column while scrolling sideways on phones */
@@ -431,7 +441,7 @@ legend { padding: 0; margin-bottom: .4rem; }
 .tt-now span { position: sticky; left: 0; display: inline-block; transform: translateY(-55%); padding: 0 .3rem; border-radius: 4px; background: #b91c1c; color: #fff; font-size: .72rem; font-weight: 700; }
 .tt-event a:hover { text-decoration: underline; }
 .tt-event.is-saved { box-shadow: inset 0 0 0 2px var(--venue-color); }
-.tt-event time { display: block; color: var(--muted); font-size: .78rem; }
+.tt-event time { color: var(--muted); font-size: .78rem; }
 .tt-note { padding: .75rem 1rem 0; margin: 0; color: var(--muted); }
 
 /* ---------- now & next ---------- */
