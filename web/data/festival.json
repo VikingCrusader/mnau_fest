@@ -2286,7 +2286,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "A relaxed gentleman who enjoys sunny windowsills.",
-      "image": "images/cats/bobes.svg"
+      "image": "images/cats/bobes.webp"
     },
     {
       "id": "c10",
@@ -2304,7 +2304,7 @@
       "goodWithCats": false,
       "apartmentSuitable": true,
       "story": "Needs a patient adopter and a calm, adult-only home.",
-      "image": "images/cats/smudla.svg"
+      "image": "images/cats/smudla.webp"
     },
     {
       "id": "c11",
@@ -2322,7 +2322,7 @@
       "goodWithCats": true,
       "apartmentSuitable": false,
       "story": "Lots of energy; best with an experienced owner.",
-      "image": "images/cats/tygr.svg"
+      "image": "images/cats/tygr.webp"
     },
     {
       "id": "c12",
@@ -2340,7 +2340,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "Loves children and purrs constantly.",
-      "image": "images/cats/zuzka.svg"
+      "image": "images/cats/zuzka.webp"
     },
     {
       "id": "c13",
