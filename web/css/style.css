@@ -376,7 +376,20 @@ legend { padding: 0; margin-bottom: .4rem; }
   border-radius: 8px; border-left: 4px solid var(--venue-color);
   background: color-mix(in srgb, var(--venue-color) 12%, white); font-size: .85rem; line-height: 1.3;
 }
+.tt-event { padding-right: 2.4rem; }
 .tt-event a { color: var(--ink); font-weight: 700; text-decoration: none; }
+/* Seminar 5: save from the timetable — icon-only heart, 32 px (WCAG 2.2 target size minimum is 24 px) */
+.save-btn.save-icon { position: absolute; top: .2rem; right: .2rem; min-height: 0; width: 2rem; height: 2rem; padding: 0; justify-content: center; }
+.save-btn.save-icon .icon-heart { width: 1rem; height: 1rem; }
+.tt-event.has-clash { background-image: repeating-linear-gradient(135deg, transparent 0 8px, rgb(180 83 9 / .12) 8px 16px); }
+.tt-clash { display: inline-block; margin-left: .3rem; padding: 0 .35rem; border-radius: 4px; background: #92400e; color: #fff; font-size: .72rem; font-weight: 700; }
+/* sticky time column while scrolling sideways on phones */
+.tt-gutter { position: sticky; left: 0; z-index: 2; background: var(--surface); }
+.tt-time { position: sticky; left: 0; z-index: 3; }
+.tt-head:first-child { left: 0; z-index: 4; }
+/* current-time line (only during the festival or with ?now=) */
+.tt-now { position: relative; z-index: 3; pointer-events: none; border-top: 2px solid #b91c1c; transform: translateY(calc(var(--offset) * 1.4rem)); }
+.tt-now span { position: sticky; left: 0; display: inline-block; transform: translateY(-55%); padding: 0 .3rem; border-radius: 4px; background: #b91c1c; color: #fff; font-size: .72rem; font-weight: 700; }
 .tt-event a:hover { text-decoration: underline; }
 .tt-event.is-saved { box-shadow: inset 0 0 0 2px var(--venue-color); }
 .tt-event time { display: block; color: var(--muted); font-size: .78rem; }

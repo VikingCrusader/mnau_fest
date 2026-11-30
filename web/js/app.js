@@ -140,7 +140,17 @@
       const label = $('.save-label', btn);
       if (label) label.textContent = on ? 'Saved' : 'Save';
     });
-    $$('.tt-event').forEach((el) => el.classList.toggle('is-saved', saved.has(el.dataset.id)));
+    // Timetable blocks: outline saved ones and mark clashes there too (Seminar 5)
+    const plan = planItems();
+    $$('.tt-event').forEach((el) => {
+      const on = saved.has(el.dataset.id);
+      el.classList.toggle('is-saved', on);
+      const clashes = on && EVENTS[el.dataset.id] ? clashesWith(eventItem(EVENTS[el.dataset.id]), plan) : [];
+      const old = $('.tt-clash', el);
+      if (clashes.length && !old) $('a', el).insertAdjacentHTML('afterend', '<span class="tt-clash">Clash</span>');
+      if (!clashes.length && old) old.remove();
+      el.classList.toggle('has-clash', clashes.length > 0);
+    });
     // Seminar 4: keep the clash visible on the card itself (the toast disappears after a few seconds
     // or is replaced by the next save). My Programme renders its own notes, so only "live" notes are managed here.
     const items = planItems();
@@ -373,29 +383,44 @@
       const open = toMin(day.opens);
       const rows = (toMin(day.closes) - open) / STEP;
       const saved = new Set(getSaved());
-      const parts = ['<div class="tt-head" style="grid-column:1;grid-row:1"></div>'];
+      const parts = ['<div class="tt-head" style="grid-column:1;grid-row:1"></div><div class="tt-gutter" style="grid-column:1;grid-row:2 / -1"></div>'];
       venues.forEach((v, i) => parts.push(`<div class="tt-head venue-${v.slug}" style="grid-column:${i + 2};grid-row:1">${escapeHTML(v.name)}</div>`));
       for (let m = open; m < toMin(day.closes); m += 60) {
-        const row = (m - open) / STEP + 2;
+        const row = (m - open) / STEP + 3; // row 1 = venue names, row 2 = spacer so the first hour label is not hidden
         parts.push(`<div class="tt-time" style="grid-column:1;grid-row:${row}">${fromMin(m)}</div><div class="tt-line" style="grid-column:2 / -1;grid-row:${row}"></div>`);
       }
       const venueIndex = (id) => venues.findIndex((v) => v.id === id);
       D.programme.filter((e) => matches(e, f))
         .sort((a, b) => venueIndex(a.venueId) - venueIndex(b.venueId) || a.start.localeCompare(b.start))
         .forEach((e) => {
-          const r1 = (toMin(hm(e.start)) - open) / STEP + 2;
-          const r2 = (toMin(hm(e.end)) - open) / STEP + 2;
-          parts.push(`<div class="tt-event venue-${VENUES[e.venueId].slug}${saved.has(e.id) ? ' is-saved' : ''}" data-id="${e.id}" style="grid-column:${venueIndex(e.venueId) + 2};grid-row:${r1} / ${r2}"><time datetime="${e.start}">${hm(e.start)}–${hm(e.end)}</time><a href="${url.event(e)}">${escapeHTML(e.title)}</a></div>`);
+          const r1 = (toMin(hm(e.start)) - open) / STEP + 3;
+          const r2 = (toMin(hm(e.end)) - open) / STEP + 3;
+          // Seminar 5: save straight from the timetable (same delegated [data-save] handler as the list)
+          parts.push(`<div class="tt-event venue-${VENUES[e.venueId].slug}${saved.has(e.id) ? ' is-saved' : ''}" data-id="${e.id}" style="grid-column:${venueIndex(e.venueId) + 2};grid-row:${r1} / ${r2}"><time datetime="${e.start}">${hm(e.start)}–${hm(e.end)}</time><a href="${url.event(e)}">${escapeHTML(e.title)}</a><button type="button" class="save-btn save-icon" data-save="${e.id}">${HEART}<span class="visually-hidden"><span class="save-label">Save</span> – ${escapeHTML(e.title)}</span></button></div>`);
         });
-      tt.innerHTML = `<p class="tt-note">${dayLong(f.day)}, ${day.opens}–${day.closes}. Saved events are outlined. On small screens, scroll sideways to see all venues.</p>
-<div class="timetable" style="--cols:${venues.length};grid-template-columns:4rem repeat(${venues.length}, minmax(10rem, 1fr));grid-template-rows:auto repeat(${rows}, 1.4rem)">${parts.join('')}</div>`;
+      // "Now" line when the shown day is today and the festival is open (testable with ?now=2027-08-06T18:00)
+      const { now, demo } = festivalNow();
+      let nowNote = '';
+      if (!demo && now.slice(0, 10) === day.date) {
+        const m = toMin(now.slice(11));
+        if (m >= open && m < toMin(day.closes)) {
+          const row = Math.floor((m - open) / STEP) + 3;
+          const offset = ((m - open) % STEP) / STEP;
+          parts.push(`<div class="tt-now" style="grid-column:1 / -1;grid-row:${row};--offset:${offset}" aria-hidden="true"><span>${now.slice(11)}</span></div>`);
+          nowNote = ` The red line marks the current time, ${now.slice(11)}.`;
+        }
+      }
+      tt.innerHTML = `<p class="tt-note">${dayLong(f.day)}, ${day.opens}–${day.closes}. Tap the heart to save an event; saved events are outlined and clashes are marked.${nowNote} On small screens, scroll sideways to see all venues.</p>
+<div class="timetable" style="--cols:${venues.length};grid-template-columns:4rem repeat(${venues.length}, minmax(10rem, 1fr));grid-template-rows:auto .75rem repeat(${rows}, 1.4rem)">${parts.join('')}</div>`;
+      updateButtons();
     }
 
     function apply() {
       const f = read();
       form.classList.toggle('is-timetable', view === 'timetable');
       if (view === 'timetable' && !f.day) { // a timetable shows one day at a time ("All days" is hidden)
-        f.day = Object.keys(DAYS)[0];
+        const today = D.festival.days.find((d) => !festivalNow().demo && d.date === festivalNow().now.slice(0, 10));
+        f.day = today ? today.id : Object.keys(DAYS)[0]; // during the festival: today, otherwise the first day
         form.querySelector(`input[name="day"][value="${f.day}"]`).checked = true;
       }
       let shown = 0;
