@@ -171,7 +171,7 @@ _TODO: who did what, how you divided tasks, how you communicated and merged work
 ### 4.1 Tools
 
 - **Claude Code** (Anthropic, model Claude Opus 5.5) in the terminal: reading the course requirements, proposing the theme, writing the specification draft, data and code, running checks and testing the website in Chrome.
-- Image generator: _TODO: name of the tool the team used_ – hero, venue pictures and cat portraits; prompts generated from `data.json` (`tools/images/make_prompts.py`), every result checked by us (`ai-images/README.md`).
+- Image generator: **Google Gemini (Hydrogen model)** – hero, venue pictures, cat portraits and 16 performer pictures; prompts generated from `data.json` (`tools/images/make_prompts.py`), every result checked by us (`ai-images/README.md`).
 - _TODO: other tools (ChatGPT, Copilot, …) if used._
 
 ### 4.2 What AI was used for – representative prompts
