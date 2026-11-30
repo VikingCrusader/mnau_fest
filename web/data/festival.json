@@ -2142,7 +2142,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "Found as a kitten in a Žižkov courtyard; loves feather toys.",
-      "image": "images/cats/mourek.svg"
+      "image": "images/cats/mourek.webp"
     },
     {
       "id": "c02",
@@ -2160,7 +2160,7 @@
       "goodWithCats": false,
       "apartmentSuitable": true,
       "story": "A lap cat who prefers to be the only cat in the home.",
-      "image": "images/cats/liza.svg"
+      "image": "images/cats/liza.webp"
     },
     {
       "id": "c03",
@@ -2178,7 +2178,7 @@
       "goodWithCats": true,
       "apartmentSuitable": false,
       "story": "Needs space to run - ideally a house with a secured garden.",
-      "image": "images/cats/pepik.svg"
+      "image": "images/cats/pepik.webp"
     },
     {
       "id": "c04",
@@ -2196,7 +2196,7 @@
       "goodWithCats": true,
       "apartmentSuitable": true,
       "story": "A senior lady looking for a quiet retirement home.",
-      "image": "images/cats/bara.svg"
+      "image": "images/cats/bara.webp"
     },
     {
       "id": "c05",
